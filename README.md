@@ -2,9 +2,13 @@
 
 > A directory of books, articles, talks, tools, communities, research, and games related to puzzle design.
 
-Resources are grouped by subject. The final section lists puzzle games by subgenre; hybrid games may appear in more than one category.
+This directory is divided into [Resources](#resources) and a [List of games](#list-of-games).
 
-## Contents
+## Resources
+
+Resources are grouped by subject.
+
+### Resource index
 
 - [Foundations and theory](#foundations-and-theory)
 - [Puzzle construction and level design](#puzzle-construction-and-level-design)
@@ -23,11 +27,11 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Communities, events, and jams](#communities-events-and-jams)
 - [Creation, analysis, and production tools](#creation-analysis-and-production-tools)
 - [Tabletop and physical puzzle traditions](#tabletop-and-physical-puzzle-traditions)
-- [Game index by subgenre](#game-index-by-subgenre)
+- [List of games](#list-of-games)
 
 ---
 
-## Foundations and theory
+### Foundations and theory
 
 | Resource | Format | Subject |
 |---|---|---|
@@ -43,7 +47,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) | Book | Forms of uncertainty in games. |
 | [*Game Feel*](https://www.game-feel.com/) | Book | Input, response, simulation, and audiovisual feedback. |
 
-## Puzzle construction and level design
+### Puzzle construction and level design
 
 | Resource | Format | Subject |
 |---|---|---|
@@ -58,7 +62,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [Cerebral Puzzle Showcase](https://www.cerebralpuzzleshowcase.com/) | Festival | Puzzle-game catalog and showcase. |
 | [Confounding Calendar](https://confoundingcalendar.itch.io/) | Anthology | Annual collection of short experimental puzzle games. |
 
-## Systems, logic, and procedural generation
+### Systems, logic, and procedural generation
 
 | Resource | Format | Subject |
 |---|---|---|
@@ -73,7 +77,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [ConwayLife Wiki](https://conwaylife.com/wiki/Main_Page) | Wiki | Cellular automata patterns and research. |
 | [Simon Tatham's Portable Puzzle Collection](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/) | Software/source | Generated implementations of many logic-puzzle forms. |
 
-## Prototyping tools and engines
+### Prototyping tools and engines
 
 | Resource | Focus |
 |---|---|
@@ -92,7 +96,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [LDtk](https://ldtk.io/) | Structured 2D level editor. |
 | [Ogmo Editor](https://ogmo-editor-3.github.io/) | Open-source 2D level editor. |
 
-## Tutorials, difficulty, and hints
+### Tutorials, difficulty, and hints
 
 | Resource | Format | Subject |
 |---|---|---|
@@ -104,7 +108,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [Game Maker's Toolkit](https://www.youtube.com/@GMTK) | Video channel | Game and level-design case studies. |
 | [Cracking the Cryptic](https://www.youtube.com/@CrackingTheCryptic) | Video channel | Expert solving of sudoku and logic variants. |
 
-## Narrative and adventure design
+### Narrative and adventure design
 
 | Resource | Format | Subject |
 |---|---|---|
@@ -117,7 +121,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [ink](https://www.inklestudios.com/ink/) | Tool | Narrative scripting and engine integration. |
 | [Twine](https://twinery.org/) | Tool | Hypertext and branching narrative. |
 
-## Playtesting, UX, and analytics
+### Playtesting, UX, and analytics
 
 | Resource | Format | Subject |
 |---|---|---|
@@ -131,7 +135,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [Sentry](https://sentry.io/) | Service | Error and crash reporting. |
 | [Backtrace](https://backtrace.io/) | Service | Game crash diagnostics. |
 
-## Accessibility
+### Accessibility
 
 | Resource | Focus |
 |---|---|
@@ -147,7 +151,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 | [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) | Web and interface accessibility standard. |
 | [Color Oracle](https://colororacle.org/) | Color-vision-deficiency simulation. |
 
-## Production, release, and preservation
+### Production, release, and preservation
 
 | Resource | Focus |
 |---|---|
@@ -165,9 +169,9 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 
 ---
 
-## Books and long-form references
+### Books and long-form references
 
-### Puzzle and game design
+#### Puzzle and game design
 
 - [*The Art of Game Design: A Book of Lenses*](https://schellgames.com/art-of-game-design/) — Jesse Schell; design lenses covering systems, players, teams, stories, and production.
 - [*Puzzlecraft*](https://lonesharkgames.com/puzzles/) — Mike Selinker and Thomas Snyder; construction principles and examples across puzzle traditions.
@@ -182,7 +186,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [*Game Feel*](https://www.game-feel.com/) — Steve Swink; real-time control and moment-to-moment response.
 - [*Level Design: Concept, Theory, and Practice*](https://book.leveldesignbook.com/) — free, evolving reference on spatial design and production.
 
-### Psychology, learning, and usability
+#### Psychology, learning, and usability
 
 - [*The Design of Everyday Things*](https://mitpress.mit.edu/9780262525671/the-design-of-everyday-things/) — Don Norman; affordances, signifiers, feedback, and conceptual models.
 - [*The Gamer's Brain*](https://celiahodent.com/the-gamers-brain/) — Celia Hodent; perception, attention, memory, learning, and UX.
@@ -193,14 +197,14 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [*Don't Make Me Think*](https://sensible.com/dont-make-me-think/) — Steve Krug; interface and web usability.
 - [*The Visual Display of Quantitative Information*](https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/) — Edward Tufte; information density and graphical integrity.
 
-### Interactive narrative and adventure design
+#### Interactive narrative and adventure design
 
 - [*Hamlet on the Holodeck*](https://mitpress.mit.edu/9780262533485/hamlet-on-the-holodeck/) — Janet Murray; agency, immersion, and procedural narrative.
 - [*The IF Theory Reader*](https://ifarchive.org/if-archive/books/IFTheoryBook.pdf) — free anthology on interactive-fiction craft and criticism.
 - [*Procedural Storytelling in Game Design*](https://www.routledge.com/Procedural-Storytelling-in-Game-Design/Short-Adams/p/book/9781138595309) — edited by Tanya X. Short and Tarn Adams.
 - [*Writing for Games*](https://www.bloomsbury.com/us/writing-for-games-9781350015326/) — Hannah Nicklin; writing as a designed, produced part of play.
 
-## Talks and video channels
+### Talks and video channels
 
 - [GDC](https://www.youtube.com/@Gdconf) — conference talks about game design and development.
 - [Game Maker's Toolkit](https://www.youtube.com/@GMTK) — video essays on puzzle, level, systemic, and accessibility design.
@@ -216,7 +220,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Cracking the Cryptic](https://www.youtube.com/@CrackingTheCryptic) — expert solvers verbalizing inference on modern sudoku variants.
 - [MIT OpenCourseWare: Game Design](https://ocw.mit.edu/search/?q=game%20design) — courses, lectures, assignments, and reading lists.
 
-### Selected talks
+#### Selected talks
 
 - Jonathan Blow, **“Designing to Reveal the Nature of the Universe”** — truth, elegance, and system discovery.
 - Jonathan Blow, **“The Unreasonable Effectiveness of Gameplay”** — what game systems can communicate uniquely.
@@ -229,9 +233,9 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - Ryan Clark, **“How to Consistently Make Profitable Indie Games”** — market research and genre legibility.
 - Zach Barth, **Zachtronics design and postmortem talks** — open-ended problems, scoring histograms, and production.
 
-## Essays, blogs, and criticism
+### Essays, blogs, and criticism
 
-### Puzzle-focused
+#### Puzzle-focused
 
 - [The Witness development blog](http://the-witness.net/news/) — design process, art, technology, and production notes.
 - [Draknek & Friends](https://www.draknek.org/) — puzzle games, publishing, and design writing.
@@ -242,7 +246,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [PuzzleScript gallery](https://www.puzzlescript.net/Gallery/) — hundreds of small rule systems to play and inspect.
 - [Thinky Puzzle Games Steam curator](https://store.steampowered.com/curator/39745250-Thinky-Games/) — a browsable catalog with short classifications.
 
-### General design and production
+#### General design and production
 
 - [Game Developer](https://www.gamedeveloper.com/) — design articles and the postmortem archive formerly hosted by Gamasutra.
 - [Lost Garden](https://lostgarden.home.blog/) — Daniel Cook on loops, skill atoms, and applied systems design.
@@ -260,7 +264,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/) — open book about software patterns used in games.
 - [Bob Nystrom's journal](https://journal.stuffwithstuff.com/) — language and game-programming essays from the author of *Game Programming Patterns*.
 
-## Podcasts and interviews
+### Podcasts and interviews
 
 - [Designer Notes](https://www.idlethumbs.net/designernotes) — long interviews focused on how designers think and work.
 - [The AIAS Game Maker's Notebook](https://www.interactive.org/Interviews/the_game_makers_notebook.asp) — interviews with senior developers across disciplines.
@@ -271,7 +275,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Script Lock](https://www.scriptlockpodcast.com/) — interviews about writing and narrative design for games.
 - [Humans Who Make Games](https://www.patreon.com/HumansWhoMakeGames) — Adam Conover's long-form creator interviews.
 
-## Academic and research gateways
+### Academic and research gateways
 
 - [DiGRA Digital Library](https://dl.digra.org/) — open proceedings from games-research conferences.
 - [Game Studies](https://gamestudies.org/) — peer-reviewed open-access journal founded in 2001.
@@ -282,7 +286,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Stanford Encyclopedia of Philosophy: Game Theory](https://plato.stanford.edu/entries/game-theory/) — reference on game theory, decisions, and incentives.
 - [The Online Encyclopedia of Integer Sequences](https://oeis.org/) — searchable mathematical patterns and references.
 
-## Communities, events, and jams
+### Communities, events, and jams
 
 - [Thinky Games Discord](https://thinkygames.com/) — follow the community link on the site for puzzle players and developers.
 - [PuzzleScript community](https://www.puzzlescript.net/Documentation/) — documentation links to the current forum/community spaces.
@@ -297,9 +301,9 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Narrative Games Conference](https://narrativegamesconference.com/) — talks and community for interactive narrative craft.
 - [IndieCade](https://www.indiecade.com/) — independent and experimental game festival.
 
-## Creation, analysis, and production tools
+### Creation, analysis, and production tools
 
-### Level and content editing
+#### Level and content editing
 
 - [Tiled](https://www.mapeditor.org/) — general-purpose 2D tile-map editor.
 - [LDtk](https://ldtk.io/) — 2D level editor with structured data export.
@@ -311,7 +315,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Mermaid](https://mermaid.js.org/) — diagrams that live beside documentation and render on GitHub.
 - [Machinations](https://machinations.io/) — model resources, economies, and feedback structures.
 
-### Art, audio, and feel
+#### Art, audio, and feel
 
 - [Aseprite](https://www.aseprite.org/) — pixel art and animation.
 - [Krita](https://krita.org/) — open-source painting and 2D art.
@@ -321,7 +325,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [FMOD](https://www.fmod.com/) and [Wwise](https://www.audiokinetic.com/en/wwise/) — interactive audio middleware.
 - [Freesound](https://freesound.org/) — community audio library with asset-specific licenses.
 
-### Testing and project hygiene
+#### Testing and project hygiene
 
 - [Git](https://git-scm.com/) and [GitHub](https://github.com/) — source control, review, issues, releases, and preservation.
 - [Git LFS](https://git-lfs.com/) — large binary asset versioning.
@@ -333,7 +337,7 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [Backtrace](https://backtrace.io/) — crash diagnostics aimed at games.
 - [Lokalise](https://lokalise.com/), [Crowdin](https://crowdin.com/), and [Weblate](https://weblate.org/) — localization workflows at different scales.
 
-## Tabletop and physical puzzle traditions
+### Tabletop and physical puzzle traditions
 
 - [MIT Mystery Hunt](https://puzzles.mit.edu/) — archive links and contemporary examples of team-based puzzle hunts.
 - [Puzzled Pint](https://puzzledpint.com/puzzles/) — monthly puzzle sets with solutions.
@@ -344,9 +348,34 @@ Resources are grouped by subject. The final section lists puzzle games by subgen
 - [World Puzzle Federation](https://worldpuzzle.org/) — competition formats and national organizations.
 - [BoardGameGeek puzzle category](https://boardgamegeek.com/boardgamecategory/1028/puzzle) — cross-referenced tabletop puzzle catalog.
 
-## Game index by subgenre
+## List of games
 
 Games are grouped by subgenre and design lineage. Hybrid games may appear in more than one category.
+
+### Subgenre index
+
+| Subgenres | Subgenres |
+|---|---|
+| [Foundational abstract and paper puzzles](#foundational-abstract-and-paper-puzzles) | [Pure deduction and logic grids](#pure-deduction-and-logic-grids) |
+| [Sokoban and block pushing](#sokoban-and-block-pushing) | [Body geometry and constrained movement](#body-geometry-and-constrained-movement) |
+| [Visual rule induction and pattern discovery](#visual-rule-induction-and-pattern-discovery) | [Character routing and indirect control](#character-routing-and-indirect-control) |
+| [Rule manipulation and semantic puzzles](#rule-manipulation-and-semantic-puzzles) | [Recursion, scale, dimensions, and impossible space](#recursion-scale-dimensions-and-impossible-space) |
+| [Paths, networks, routing, and line drawing](#paths-networks-routing-and-line-drawing) | [Spatial packing, assembly, and object arrangement](#spatial-packing-assembly-and-object-arrangement) |
+| [Observation, sorting, and cataloguing](#observation-sorting-and-cataloguing) | [Mechanical contraptions and puzzle boxes](#mechanical-contraptions-and-puzzle-boxes) |
+| [Environmental first-person puzzle worlds](#environmental-first-person-puzzle-worlds) | [Portal, energy, and test-chamber puzzlers](#portal-energy-and-test-chamber-puzzlers) |
+| [Physics, construction, and engineering](#physics-construction-and-engineering) | [Time manipulation, prediction, and loops](#time-manipulation-prediction-and-loops) |
+| [Programming, instruction, and automation](#programming-instruction-and-automation) | [Factory, logistics, and optimization sandboxes](#factory-logistics-and-optimization-sandboxes) |
+| [Turn-based spatial tactics as puzzles](#turn-based-spatial-tactics-as-puzzles) | [Stealth and route-planning puzzles](#stealth-and-route-planning-puzzles) |
+| [Puzzle-platformers and ability gating](#puzzle-platformers-and-ability-gating) | [Hidden knowledge, metapuzzles, and secret worlds](#hidden-knowledge-metapuzzles-and-secret-worlds) |
+| [Detective, evidence, and reconstruction](#detective-evidence-and-reconstruction) | [Language, translation, codes, and cryptography](#language-translation-codes-and-cryptography) |
+| [Word puzzles](#word-puzzles) | [Number, nonogram, and pencil-puzzle videogames](#number-nonogram-and-pencil-puzzle-videogames) |
+| [Compact number and gesture systems](#compact-number-and-gesture-systems) | [Tile matching, match-three, and chain reactions](#tile-matching-match-three-and-chain-reactions) |
+| [Falling-block and real-time action puzzles](#falling-block-and-real-time-action-puzzles) | [Point-and-click and inventory adventures](#point-and-click-and-inventory-adventures) |
+| [Escape rooms and linked puzzle adventures](#escape-rooms-and-linked-puzzle-adventures) | [Cooperative and asymmetric communication](#cooperative-and-asymmetric-communication) |
+| [Audio and rhythm puzzles](#audio-and-rhythm-puzzles) | [Narrative-form and interface puzzles](#narrative-form-and-interface-puzzles) |
+| [Horror puzzles](#horror-puzzles) | [Card, deck, and dice puzzles](#card-deck-and-dice-puzzles) |
+| [VR and embodied spatial puzzles](#vr-and-embodied-spatial-puzzles) | [Open-ended construction and multiple-solution puzzles](#open-ended-construction-and-multiple-solution-puzzles) |
+| [Daily, generated, and community-authored puzzles](#daily-generated-and-community-authored-puzzles) | [Hybrid and cross-category games](#hybrid-and-cross-category-games) |
 
 ### Foundational abstract and paper puzzles
 
