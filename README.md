@@ -379,867 +379,867 @@ Games are grouped by subgenre and design lineage. Hybrid games may appear in mor
 
 ### Foundational abstract and paper puzzles
 
-- *Chess*
-- *Go*
-- *Shogi*
-- *Xiangqi*
-- *Othello/Reversi*
-- *Hex*
-- *Mancala*
-- *Backgammon*
-- *Sokoban*
-- *Klotski*
-- *Rush Hour*
-- *Peg Solitaire*
-- *Mastermind*
-- *SET*
-- *Ricochet Robots*
-- *Black Box*
-- *Sudoku*
-- *Kakuro*
-- *Slitherlink*
-- *Nurikabe*
-- *Hashiwokakero*
-- *Akari*
-- *Hitori*
-- *Masyu*
-- *Fillomino*
-- *Heyawake*
-- *Tangram*
-- *Pentominoes*
-- *Tower of Hanoi*
-- *Rubik's Cube*
-- *15 Puzzle*
-- *Bedlam Cube*
-- *Hanabi*
-- *The Crew*
-- *Codenames*
-- *Decrypto*
-- *MicroMacro: Crime City*
-- *Turing Machine*
+- [*Chess*](https://en.wikipedia.org/wiki/Chess)
+- [*Go*](https://en.wikipedia.org/wiki/Go_(game))
+- [*Shogi*](https://en.wikipedia.org/wiki/Shogi)
+- [*Xiangqi*](https://en.wikipedia.org/wiki/Xiangqi)
+- [*Othello/Reversi*](https://en.wikipedia.org/wiki/Reversi)
+- [*Hex*](https://en.wikipedia.org/wiki/Hex_(board_game))
+- [*Mancala*](https://en.wikipedia.org/wiki/Mancala)
+- [*Backgammon*](https://en.wikipedia.org/wiki/Backgammon)
+- [*Sokoban*](https://en.wikipedia.org/wiki/Sokoban)
+- [*Klotski*](https://en.wikipedia.org/wiki/Klotski)
+- [*Rush Hour*](https://en.wikipedia.org/wiki/Rush_Hour_(puzzle))
+- [*Peg Solitaire*](https://en.wikipedia.org/wiki/Peg_solitaire)
+- [*Mastermind*](https://en.wikipedia.org/wiki/Mastermind_(board_game))
+- [*SET*](https://en.wikipedia.org/wiki/Set_(card_game))
+- [*Ricochet Robots*](https://en.wikipedia.org/wiki/Ricochet_Robot)
+- [*Black Box*](https://en.wikipedia.org/wiki/Black_Box_(game))
+- [*Sudoku*](https://en.wikipedia.org/wiki/Sudoku)
+- [*Kakuro*](https://en.wikipedia.org/wiki/Kakuro)
+- [*Slitherlink*](https://en.wikipedia.org/wiki/Slitherlink)
+- [*Nurikabe*](https://en.wikipedia.org/wiki/Nurikabe_(puzzle))
+- [*Hashiwokakero*](https://en.wikipedia.org/wiki/Hashiwokakero)
+- [*Akari*](https://en.wikipedia.org/wiki/Light_Up_(puzzle))
+- [*Hitori*](https://en.wikipedia.org/wiki/Hitori)
+- [*Masyu*](https://en.wikipedia.org/wiki/Masyu)
+- [*Fillomino*](https://en.wikipedia.org/wiki/Fillomino)
+- [*Heyawake*](https://en.wikipedia.org/wiki/Heyawake)
+- [*Tangram*](https://en.wikipedia.org/wiki/Tangram)
+- [*Pentominoes*](https://en.wikipedia.org/wiki/Pentomino)
+- [*Tower of Hanoi*](https://en.wikipedia.org/wiki/Tower_of_Hanoi)
+- [*Rubik's Cube*](https://en.wikipedia.org/wiki/Rubik%27s_Cube)
+- [*15 Puzzle*](https://en.wikipedia.org/wiki/15_Puzzle)
+- [*Bedlam Cube*](https://en.wikipedia.org/wiki/Bedlam_cube)
+- [*Hanabi*](https://en.wikipedia.org/wiki/Hanabi_(card_game))
+- [*The Crew*](https://en.wikipedia.org/wiki/The_Crew:_The_Quest_for_Planet_Nine)
+- [*Codenames*](https://en.wikipedia.org/wiki/Codenames_(board_game))
+- [*Decrypto*](https://en.wikipedia.org/wiki/Decrypto)
+- [*MicroMacro: Crime City*](https://en.wikipedia.org/wiki/MicroMacro:_Crime_City)
+- [*Turing Machine*](https://www.scorpionmasque.com/en/turingmachine)
 
 ### Pure deduction and logic grids
 
-- *Hexcells series*
-- *Tametsi*
-- *14 Minesweeper Variants*
-- *14 Minesweeper Variants 2*
-- *Understand*
-- *The Fools' Errand*
-- *3 in Three*
-- *Sherlock: The Riddle of the Crown Jewels*
-- *Bombe*
-- *Minesweeper*
-- *Chocolate Fix*
+- [*Hexcells series*](https://store.steampowered.com/app/265890/Hexcells/)
+- [*Tametsi*](https://store.steampowered.com/app/709920/Tametsi/)
+- [*14 Minesweeper Variants*](https://store.steampowered.com/app/1865060/14_Minesweeper_Variants/)
+- [*14 Minesweeper Variants 2*](https://store.steampowered.com/app/2631960/14_Minesweeper_Variants_2/)
+- [*Understand*](https://store.steampowered.com/app/1299400/Understand/)
+- [*The Fools' Errand*](https://en.wikipedia.org/wiki/The_Fool%27s_Errand)
+- [*3 in Three*](https://en.wikipedia.org/wiki/3_in_Three)
+- [*Sherlock: The Riddle of the Crown Jewels*](https://en.wikipedia.org/wiki/Sherlock:_The_Riddle_of_the_Crown_Jewels)
+- [*Bombe*](https://store.steampowered.com/app/2262930/Bombe/)
+- [*Minesweeper*](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
+- [*Chocolate Fix*](https://www.ravensburger.us/en-US/products/games/thinkfun/chocolate-fix-76330)
 - *Logic Town*
-- *Inspector Parker*
-- *Everyday Genius: SquareLogic*
-- *CrossCells*
-- *Delete*
-- *Polimines*
-- *Fine Sweeper*
-- *Globesweeper*
+- [*Inspector Parker*](https://www.gamehouse.com/games/inspector-parker)
+- [*Everyday Genius: SquareLogic*](https://store.steampowered.com/app/32150/Everyday_Genius_SquareLogic/)
+- [*CrossCells*](https://store.steampowered.com/app/632000/CrossCells/)
+- [*Delete*](https://store.steampowered.com/app/773670/Delete/)
+- [*Polimines*](https://store.steampowered.com/app/1892790/Polimines/)
+- [*Fine Sweeper*](https://store.steampowered.com/app/367000/Fine_Sweeper/)
+- [*Globesweeper*](https://store.steampowered.com/app/982220/Globesweeper/)
 - [Simon Tatham's Portable Puzzle Collection](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/)
 
 ### Sokoban and block pushing
 
-- *Sokoban*
-- *Stephen's Sausage Roll*
-- *A Monster's Expedition*
-- *Bonfire Peaks*
-- *Can of Wormholes*
-- *A Good Snowman Is Hard to Build*
-- *Sokobond*
-- *Pipe Push Paradise*
-- *Hiding Spot*
-- *Puddle Knights*
-- *Room to Grow*
-- *Shackle*
+- [*Sokoban*](https://en.wikipedia.org/wiki/Sokoban)
+- [*Stephen's Sausage Roll*](https://store.steampowered.com/app/353540/Stephens_Sausage_Roll/)
+- [*A Monster's Expedition*](https://store.steampowered.com/app/1052990/A_Monsters_Expedition/)
+- [*Bonfire Peaks*](https://store.steampowered.com/app/1147890/Bonfire_Peaks/)
+- [*Can of Wormholes*](https://store.steampowered.com/app/1295320/Can_of_Wormholes/)
+- [*A Good Snowman Is Hard to Build*](https://store.steampowered.com/app/316610/A_Good_Snowman_Is_Hard_To_Build/)
+- [*Sokobond*](https://store.steampowered.com/app/290260/Sokobond/)
+- [*Pipe Push Paradise*](https://store.steampowered.com/app/721390/Pipe_Push_Paradise/)
+- [*Hiding Spot*](https://store.steampowered.com/app/950140/Hiding_Spot/)
+- [*Puddle Knights*](https://store.steampowered.com/app/1180540/Puddle_Knights/)
+- [*Room to Grow*](https://store.steampowered.com/app/1471960/Room_to_Grow/)
+- [*Shackle*](https://steven-miller.itch.io/shackle)
 - *Skye*
-- *Headlong Hunt*
-- *An Architect's Adventure*
-- *Sokobear*
-- *SokoChess*
-- *Sokobos*
-- *Box: The Game*
-- *Sokobond Express*
+- [*Headlong Hunt*](https://store.steampowered.com/app/2323660/Headlong_Hunt/)
+- [*An Architect's Adventure*](https://store.steampowered.com/app/1747510/An_Architects_Adventure/)
+- [*Sokobear*](https://store.steampowered.com/app/1907800/Sokobear_Spring/)
+- [*SokoChess*](https://store.steampowered.com/app/1960400/SokoChess/)
+- [*Sokobos*](https://store.steampowered.com/app/1655890/Sokobos/)
+- [*Box: The Game*](https://store.steampowered.com/app/879850/Box_The_Game/)
+- [*Sokobond Express*](https://store.steampowered.com/app/1701330/Sokobond_Express/)
 
 ### Body geometry and constrained movement
 
-- *Snakebird*
-- *Snakebird Primer*
-- *Jelly Is Sticky*
-- *A Snake's Tale*
-- *Can of Wormholes*
-- *Sausage Dog Tends to Infinity*
-- *Apple Worm*
-- *Worm Jazz*
-- *Snekoban*
+- [*Snakebird*](https://store.steampowered.com/app/357300/Snakebird/)
+- [*Snakebird Primer*](https://store.steampowered.com/app/1014140/Snakebird_Primer/)
+- [*Jelly Is Sticky*](https://store.steampowered.com/app/1492620/Jelly_Is_Sticky/)
+- [*A Snake's Tale*](https://store.steampowered.com/app/654810/A_Snakes_Tale/)
+- [*Can of Wormholes*](https://store.steampowered.com/app/1295320/Can_of_Wormholes/)
+- [*Sausage Dog Tends to Infinity*](https://store.steampowered.com/app/1299340/Sausage_Dog_Tends_To_Infinity/)
+- [*Apple Worm*](https://apps.apple.com/us/app/apple-worm-logic-puzzle/id1494694347)
+- [*Worm Jazz*](https://store.steampowered.com/app/1259370/Worm_Jazz/)
+- [*Snekoban*](https://store.steampowered.com/app/4209690/Snekoban/)
 - *Tail Quest*
-- *Fish Fillets*
-- *Fish Fillets 2*
-- *Denki Blocks!*
-- *Caterpillarnoid*
-- *Rota*
-- *Yugo Puzzle*
+- [*Fish Fillets*](https://fillets.sourceforge.net/)
+- [*Fish Fillets 2*](https://store.steampowered.com/app/33950/Fish_Fillets_2/)
+- [*Denki Blocks!*](https://en.wikipedia.org/wiki/Denki_Blocks!)
+- [*Caterpillarnoid*](https://store.steampowered.com/app/1349920/Caterpillarnoid/)
+- [*Rota*](https://store.steampowered.com/app/1993830/ROTA_Bend_Gravity/)
+- [*Yugo Puzzle*](https://store.steampowered.com/app/1693260/Yugo_Puzzle/)
 
 ### Visual rule induction and pattern discovery
 
-- *The Witness*
-- *Taiji*
-- *Understand*
-- *Linelith*
-- *Sensorium*
-- *The Looker*
-- *LOK Digital*
-- *Polimines*
-- *Polimines 2*
-- *The Devil's Calculator*
-- *Bombe*
-- *The Guides Axiom*
+- [*The Witness*](https://store.steampowered.com/app/210970/The_Witness/)
+- [*Taiji*](https://store.steampowered.com/app/1141580/Taiji/)
+- [*Understand*](https://store.steampowered.com/app/1299400/Understand/)
+- [*Linelith*](https://store.steampowered.com/app/1923790/Linelith/)
+- [*Sensorium*](https://store.steampowered.com/app/1307870/Sensorium/)
+- [*The Looker*](https://store.steampowered.com/app/1985690/The_Looker/)
+- [*LOK Digital*](https://store.steampowered.com/app/2207440/LOK_Digital/)
+- [*Polimines*](https://store.steampowered.com/app/1892790/Polimines/)
+- [*Polimines 2*](https://store.steampowered.com/app/2328730/Polimines_2/)
+- [*The Devil's Calculator*](https://store.steampowered.com/app/1014280/The_Devils_Calculator/)
+- [*Bombe*](https://store.steampowered.com/app/2262930/Bombe/)
+- [*The Guides Axiom*](https://apps.apple.com/us/app/the-guides-axiom/id1265157039)
 
 ### Character routing and indirect control
 
-- *Lemmings*
-- *ChuChu Rocket!*
-- *Adventures of Lolo*
-- *Mole Mania*
-- *Kickle Cubicle*
-- *Solomon's Key*
-- *Fire 'n Ice*
-- *Boulder Dash*
-- *Supaplex*
-- *Emerald Mine*
-- *The Lost Vikings*
-- *Clones*
-- *Flockers*
-- *MouseCraft*
-- *Dwarfs!?*
-- *Eets*
-- *Mario vs. Donkey Kong*
-- *Toki Tori*
-- *Sleepwalker*
+- [*Lemmings*](https://en.wikipedia.org/wiki/Lemmings_(video_game))
+- [*ChuChu Rocket!*](https://en.wikipedia.org/wiki/ChuChu_Rocket!)
+- [*Adventures of Lolo*](https://en.wikipedia.org/wiki/Adventures_of_Lolo)
+- [*Mole Mania*](https://en.wikipedia.org/wiki/Mole_Mania)
+- [*Kickle Cubicle*](https://en.wikipedia.org/wiki/Kickle_Cubicle)
+- [*Solomon's Key*](https://en.wikipedia.org/wiki/Solomon%27s_Key)
+- [*Fire 'n Ice*](https://en.wikipedia.org/wiki/Fire_%27n_Ice)
+- [*Boulder Dash*](https://store.steampowered.com/app/3124310/BOULDER_DASH_40th_Anniversary/)
+- [*Supaplex*](https://store.steampowered.com/app/833140/SUPAPLEX/)
+- [*Emerald Mine*](https://en.wikipedia.org/wiki/Emerald_Mine)
+- [*The Lost Vikings*](https://en.wikipedia.org/wiki/The_Lost_Vikings)
+- [*Clones*](https://store.steampowered.com/app/29000/Clones/)
+- [*Flockers*](https://store.steampowered.com/app/260330/Flockers/)
+- [*MouseCraft*](https://store.steampowered.com/app/252750/MouseCraft/)
+- [*Dwarfs!?*](https://store.steampowered.com/app/35480/Dwarfs/)
+- [*Eets*](https://store.steampowered.com/app/214550/Eets_Munchies/)
+- [*Mario vs. Donkey Kong*](https://en.wikipedia.org/wiki/Mario_vs._Donkey_Kong)
+- [*Toki Tori*](https://store.steampowered.com/app/38700/Toki_Tori/)
+- [*Sleepwalker*](https://en.wikipedia.org/wiki/Sleepwalker_(video_game))
 
 ### Rule manipulation and semantic puzzles
 
-- *Baba Is You*
+- [*Baba Is You*](https://store.steampowered.com/app/736260/Baba_Is_You/)
 - [*Baba Is You: Museum and level packs*](https://store.steampowered.com/app/736260/Baba_Is_You/)
-- *N Step Steve*
-- *N Step Steve: Part 2*
-- *Patrick's Parabox*
-- *Recursed*
+- [*N Step Steve*](https://epicpikaguy.itch.io/n-step-steve-part-1)
+- [*N Step Steve: Part 2*](https://epicpikaguy.itch.io/n-step-steve-part-2)
+- [*Patrick's Parabox*](https://store.steampowered.com/app/1260520/Patricks_Parabox/)
+- [*Recursed*](https://store.steampowered.com/app/497780/Recursed/)
 - [*The Password Game*](https://neal.fun/password-game/)
-- *Altered*
-- *Evergate*
-- *Yugo Puzzle*
-- *Magicube*
-- *Induction*
-- *Ouros*
-- *Bean and Nothingness*
-- *Lime Rick*
-- *Swapbot*
+- [*Altered*](https://store.steampowered.com/app/973250/Altered/)
+- [*Evergate*](https://store.steampowered.com/app/845030/Evergate/)
+- [*Yugo Puzzle*](https://store.steampowered.com/app/1693260/Yugo_Puzzle/)
+- [*Magicube*](https://store.steampowered.com/app/2216120/Magicube/)
+- [*Induction*](https://store.steampowered.com/app/381890/Induction/)
+- [*Ouros*](https://store.steampowered.com/app/2452920/Ouros/)
+- [*Bean and Nothingness*](https://store.steampowered.com/app/1706090/Bean_and_Nothingness/)
+- [*Lime Rick*](https://www.kongregate.com/games/kissmaj7/lime-rick)
+- [*Swapbot*](https://gate.itch.io/swapbot)
 
 ### Recursion, scale, dimensions, and impossible space
 
-- *Patrick's Parabox*
-- *Antichamber*
-- *Manifold Garden*
-- *Viewfinder*
-- *Superliminal*
-- *Maquette*
-- *Monument Valley*
-- *Monument Valley 2*
-- *Fragments of Euclid*
-- *Museum of Simulation Technology*
-- *4D Golf*
-- *HyperRogue*
-- *Hyperbolica*
-- *The Bridge*
-- *Echochrome*
-- *Hocus*
-- *Gorogoa*
+- [*Patrick's Parabox*](https://store.steampowered.com/app/1260520/Patricks_Parabox/)
+- [*Antichamber*](https://store.steampowered.com/app/219890/Antichamber/)
+- [*Manifold Garden*](https://store.steampowered.com/app/473950/Manifold_Garden/)
+- [*Viewfinder*](https://store.steampowered.com/app/1382070/Viewfinder/)
+- [*Superliminal*](https://store.steampowered.com/app/1049410/Superliminal/)
+- [*Maquette*](https://store.steampowered.com/app/762840/Maquette/)
+- [*Monument Valley*](https://store.steampowered.com/app/1927720/Monument_Valley/)
+- [*Monument Valley 2*](https://store.steampowered.com/app/1927740/Monument_Valley_2/)
+- [*Fragments of Euclid*](https://nusan.itch.io/fragments-of-euclid)
+- [*Museum of Simulation Technology*](https://www.dayofthedevs.org/games/museum-of-simulation-technology)
+- [*4D Golf*](https://store.steampowered.com/app/2147950/4D_Golf/)
+- [*HyperRogue*](https://store.steampowered.com/app/342610/HyperRogue/)
+- [*Hyperbolica*](https://store.steampowered.com/app/1256230/Hyperbolica/)
+- [*The Bridge*](https://store.steampowered.com/app/204240/The_Bridge/)
+- [*Echochrome*](https://en.wikipedia.org/wiki/Echochrome)
+- [*Hocus*](https://play.google.com/store/apps/details?id=com.gamebrain.hocusgo)
+- [*Gorogoa*](https://store.steampowered.com/app/557600/Gorogoa/)
 
 ### Paths, networks, routing, and line drawing
 
-- *Cosmic Express*
-- *Trainyard*
-- *Mini Metro*
-- *Mini Motorways*
-- *Railbound*
-- *Freeways*
-- *LYNE*
-- *The Sequence*
-- *The Sequence 2*
-- *Pipe Mania/Pipe Dream*
-- *Flow Free*
-- *Entanglement*
-- *Klocki*
-- *Hook*
-- *Golf Peaks*
-- *Freshly Frosted*
-- *Rytmos*
-- *Traffix*
-- *Conduct THIS!*
-- *Subway Shuffle*
-- *Loops of Zen*
-- *Archaica: The Path of Light*
+- [*Cosmic Express*](https://store.steampowered.com/app/583270/Cosmic_Express/)
+- [*Trainyard*](https://www.trainyard.ca/)
+- [*Mini Metro*](https://store.steampowered.com/app/287980/Mini_Metro/)
+- [*Mini Motorways*](https://store.steampowered.com/app/1127500/Mini_Motorways/)
+- [*Railbound*](https://store.steampowered.com/app/1967510/Railbound/)
+- [*Freeways*](https://store.steampowered.com/app/780210/Freeways/)
+- [*LYNE*](https://store.steampowered.com/app/266010/LYNE/)
+- [*The Sequence*](https://store.steampowered.com/app/454320/the_Sequence/)
+- [*The Sequence 2*](https://store.steampowered.com/app/1560450/the_Sequence_2/)
+- [*Pipe Mania/Pipe Dream*](https://en.wikipedia.org/wiki/Pipe_Mania)
+- [*Flow Free*](https://apps.apple.com/us/app/flow-free/id526641427)
+- [*Entanglement*](https://store.steampowered.com/app/719140/Entanglement/)
+- [*Klocki*](https://store.steampowered.com/app/499440/klocki/)
+- [*Hook*](https://store.steampowered.com/app/367580/Hook/)
+- [*Golf Peaks*](https://store.steampowered.com/app/923260/Golf_Peaks/)
+- [*Freshly Frosted*](https://store.steampowered.com/app/1070790/Freshly_Frosted/)
+- [*Rytmos*](https://store.steampowered.com/app/1634220/Rytmos/)
+- [*Traffix*](https://store.steampowered.com/app/1102580/Traffix/)
+- [*Conduct THIS!*](https://apps.apple.com/us/app/conduct-this-train-action/id1151455384)
+- [*Subway Shuffle*](https://www.mobygames.com/game/38830/subway-shuffle/)
+- [*Loops of Zen*](https://store.steampowered.com/app/563710/Loops_of_Zen/)
+- [*Archaica: The Path of Light*](https://store.steampowered.com/app/550590/Archaica_The_Path_of_Light/)
 
 ### Spatial packing, assembly, and object arrangement
 
-- *inbento*
-- *Wilmot's Warehouse*
-- *Unpacking*
-- *A Little to the Left*
-- *Assemble with Care*
-- *Scalak*
-- *NABOKI*
-- *Klocki*
-- *Zenge*
-- *Push*
-- *Hook*
-- *Pack Master*
+- [*inbento*](https://store.steampowered.com/app/1567440/inbento/)
+- [*Wilmot's Warehouse*](https://store.steampowered.com/app/839870/Wilmots_Warehouse/)
+- [*Unpacking*](https://store.steampowered.com/app/1135690/Unpacking/)
+- [*A Little to the Left*](https://store.steampowered.com/app/1629520/A_Little_to_the_Left/)
+- [*Assemble with Care*](https://store.steampowered.com/app/1202900/Assemble_with_Care/)
+- [*Scalak*](https://store.steampowered.com/app/858760/Scalak/)
+- [*NABOKI*](https://store.steampowered.com/app/1177130/NABOKI/)
+- [*Klocki*](https://store.steampowered.com/app/499440/klocki/)
+- [*Zenge*](https://store.steampowered.com/app/461840/Zenge/)
+- [*Push*](https://store.steampowered.com/app/676430/PUSH/)
+- [*Hook*](https://store.steampowered.com/app/367580/Hook/)
+- [*Pack Master*](https://apps.apple.com/us/app/pack-master/id1457690430)
 - *Fit the Fat*
-- *Blockwick 2*
-- *Interlocked*
-- *Shadowmatic*
-- *Art of Balance*
-- *Cats Organized Neatly*
-- *Dogs Organized Neatly*
-- *The Shape of Things*
-- *Please, Touch the Artwork 2*
-- *Is This Seat Taken?*
+- [*Blockwick 2*](https://store.steampowered.com/app/377660/Blockwick_2/)
+- [*Interlocked*](https://apps.apple.com/us/app/interlocked/id554072547)
+- [*Shadowmatic*](https://apps.apple.com/us/app/shadowmatic/id775888026)
+- [*Art of Balance*](https://en.wikipedia.org/wiki/Art_of_Balance)
+- [*Cats Organized Neatly*](https://store.steampowered.com/app/1369340/Cats_Organized_Neatly/)
+- [*Dogs Organized Neatly*](https://store.steampowered.com/app/1597730/Dogs_Organized_Neatly/)
+- [*The Shape of Things*](https://store.steampowered.com/app/1853410/The_Shape_of_Things/)
+- [*Please, Touch the Artwork 2*](https://store.steampowered.com/app/2600140/Please_Touch_The_Artwork_2/)
+- [*Is This Seat Taken?*](https://store.steampowered.com/app/3035120/Is_This_Seat_Taken/)
 - *Master of the Grid*
 
 ### Observation, sorting, and cataloguing
 
-- *Hidden Folks*
-- *Strange Horticulture*
-- *Strange Antiquities*
-- *Botany Manor*
-- *Wilmot's Warehouse*
-- *A Little to the Left*
-- *Please, Touch the Artwork 2*
-- *TOEM*
-- *Birth*
-- *The Star Named EOS*
-- *The Shape of Things*
-- *Unpacking*
-- *I Am Dead*
-- *Behind the Frame*
-- *Hidden Through Time*
-- *Ever Seen a Cat?*
-- *A Castle Full of Cats*
-- *Labyrinth City*
-- *Wind Peaks*
+- [*Hidden Folks*](https://store.steampowered.com/app/435400/Hidden_Folks/)
+- [*Strange Horticulture*](https://store.steampowered.com/app/1574580/Strange_Horticulture/)
+- [*Strange Antiquities*](https://store.steampowered.com/app/2885870/Strange_Antiquities/)
+- [*Botany Manor*](https://store.steampowered.com/app/1425350/Botany_Manor/)
+- [*Wilmot's Warehouse*](https://store.steampowered.com/app/839870/Wilmots_Warehouse/)
+- [*A Little to the Left*](https://store.steampowered.com/app/1629520/A_Little_to_the_Left/)
+- [*Please, Touch the Artwork 2*](https://store.steampowered.com/app/2600140/Please_Touch_The_Artwork_2/)
+- [*TOEM*](https://store.steampowered.com/app/1307580/TOEM_A_Photo_Adventure/)
+- [*Birth*](https://store.steampowered.com/app/1889040/Birth/)
+- [*The Star Named EOS*](https://store.steampowered.com/app/1619230/The_Star_Named_EOS/)
+- [*The Shape of Things*](https://store.steampowered.com/app/1853410/The_Shape_of_Things/)
+- [*Unpacking*](https://store.steampowered.com/app/1135690/Unpacking/)
+- [*I Am Dead*](https://store.steampowered.com/app/951750/I_Am_Dead/)
+- [*Behind the Frame*](https://store.steampowered.com/app/1634150/Behind_the_Frame_The_Finest_Scenery/)
+- [*Hidden Through Time*](https://store.steampowered.com/app/524910/Hidden_Through_Time/)
+- [*Ever Seen a Cat?*](https://store.steampowered.com/app/1733060/Ever_Seen_A_Cat/)
+- [*A Castle Full of Cats*](https://store.steampowered.com/app/2070550/A_Castle_Full_of_Cats/)
+- [*Labyrinth City*](https://store.steampowered.com/app/1421790/Labyrinth_City_Pierre_the_Maze_Detective/)
+- [*Wind Peaks*](https://store.steampowered.com/app/1348920/Wind_Peaks/)
 
 ### Mechanical contraptions and puzzle boxes
 
-- *The Room series*
-- *The House of Da Vinci series*
-- *Boxes: Lost Fragments*
-- *Safecracker*
-- *Gorogoa*
-- *Doors: Paradox*
-- *Machinika Museum*
-- *The Birdcage series*
-- *The Eyes of Ara*
-- *Gordian Rooms*
-- *Puzzle Agent*
-- *Puzzle Agent 2*
-- *Tiny Bang Story*
-- *Agent A*
-- *Forever Lost*
-- *The Almost Gone*
+- [*The Room series*](https://store.steampowered.com/app/288160/The_Room/)
+- [*The House of Da Vinci series*](https://store.steampowered.com/app/522470/The_House_of_Da_Vinci/)
+- [*Boxes: Lost Fragments*](https://store.steampowered.com/app/2019810/Boxes_Lost_Fragments/)
+- [*Safecracker*](https://store.steampowered.com/app/3260/Safecracker_The_Ultimate_Puzzle_Adventure/)
+- [*Gorogoa*](https://store.steampowered.com/app/557600/Gorogoa/)
+- [*Doors: Paradox*](https://store.steampowered.com/app/1622770/Doors_Paradox/)
+- [*Machinika Museum*](https://store.steampowered.com/app/1507190/Machinika_Museum/)
+- [*The Birdcage series*](https://apps.apple.com/us/app/the-birdcage/id1187858976)
+- [*The Eyes of Ara*](https://store.steampowered.com/app/454250/The_Eyes_of_Ara/)
+- [*Gordian Rooms*](https://store.steampowered.com/app/1285080/Gordian_Rooms_1_A_curious_heritage/)
+- [*Puzzle Agent*](https://store.steampowered.com/app/31270/Puzzle_Agent/)
+- [*Puzzle Agent 2*](https://store.steampowered.com/app/94590/Puzzle_Agent_2/)
+- [*Tiny Bang Story*](https://store.steampowered.com/app/96000/The_Tiny_Bang_Story/)
+- [*Agent A*](https://store.steampowered.com/app/801480/Agent_A_A_puzzle_in_disguise/)
+- [*Forever Lost*](https://store.steampowered.com/app/1662700/Forever_Lost/)
+- [*The Almost Gone*](https://store.steampowered.com/app/1115780/The_Almost_Gone/)
 
 ### Environmental first-person puzzle worlds
 
-- *Myst*
-- *Riven*
-- *The Witness*
-- *The Talos Principle*
-- *The Talos Principle 2*
-- *Outer Wilds*
-- *Quern: Undying Thoughts*
-- *Obduction*
-- *Firmament*
-- *The Sojourn*
-- *Sensorium*
-- *Filament*
-- *Haven Moon*
-- *Schizm*
-- *The Solus Project*
-- *Islands of Insight*
-- *The Looker*
-- *The Search*
-- *Eastshade*
+- [*Myst*](https://store.steampowered.com/app/1255560/Myst/)
+- [*Riven*](https://store.steampowered.com/app/1712350/Riven/)
+- [*The Witness*](https://store.steampowered.com/app/210970/The_Witness/)
+- [*The Talos Principle*](https://store.steampowered.com/app/257510/The_Talos_Principle/)
+- [*The Talos Principle 2*](https://store.steampowered.com/app/835960/The_Talos_Principle_2/)
+- [*Outer Wilds*](https://store.steampowered.com/app/753640/Outer_Wilds/)
+- [*Quern: Undying Thoughts*](https://store.steampowered.com/app/512790/Quern_Undying_Thoughts/)
+- [*Obduction*](https://store.steampowered.com/app/306760/Obduction/)
+- [*Firmament*](https://store.steampowered.com/app/754890/Firmament/)
+- [*The Sojourn*](https://store.steampowered.com/app/794960/The_Sojourn/)
+- [*Sensorium*](https://store.steampowered.com/app/1307870/Sensorium/)
+- [*Filament*](https://store.steampowered.com/app/1137350/Filament/)
+- [*Haven Moon*](https://store.steampowered.com/app/493720/Haven_Moon/)
+- [*Schizm*](https://store.steampowered.com/app/1709550/Schizm_Mysterious_Journey/)
+- [*The Solus Project*](https://store.steampowered.com/app/313630/The_Solus_Project/)
+- [*Islands of Insight*](https://store.steampowered.com/app/2071500/Islands_of_Insight/)
+- [*The Looker*](https://store.steampowered.com/app/1985690/The_Looker/)
+- [*The Search*](https://store.steampowered.com/app/566190/The_Search/)
+- [*Eastshade*](https://store.steampowered.com/app/715560/Eastshade/)
 
 ### Portal, energy, and test-chamber puzzlers
 
-- *Portal*
-- *Portal 2*
-- *Q.U.B.E.*
-- *Q.U.B.E. 2*
-- *The Swapper*
-- *The Turing Test*
-- *The Entropy Centre*
-- *Relicta*
-- *Lightmatter*
-- *Magnetic: Cage Closed*
-- *Quantum Conundrum*
-- *The Spectrum Retreat*
-- *Pneuma: Breath of Life*
-- *The Ball*
-- *Magrunner: Dark Pulse*
-- *ChromaGun*
-- *The GoD Unit*
-- *Gravitas*
-- *Hourglass*
+- [*Portal*](https://store.steampowered.com/app/400/Portal/)
+- [*Portal 2*](https://store.steampowered.com/app/620/Portal_2/)
+- [*Q.U.B.E.*](https://store.steampowered.com/app/1564220/QUBE_10th_Anniversary/)
+- [*Q.U.B.E. 2*](https://store.steampowered.com/app/359100/QUBE_2/)
+- [*The Swapper*](https://store.steampowered.com/app/231160/The_Swapper/)
+- [*The Turing Test*](https://store.steampowered.com/app/499520/The_Turing_Test/)
+- [*The Entropy Centre*](https://store.steampowered.com/app/1730590/The_Entropy_Centre/)
+- [*Relicta*](https://store.steampowered.com/app/941570/Relicta/)
+- [*Lightmatter*](https://store.steampowered.com/app/994140/Lightmatter/)
+- [*Magnetic: Cage Closed*](https://store.steampowered.com/app/344410/Magnetic_Cage_Closed/)
+- [*Quantum Conundrum*](https://store.steampowered.com/app/200010/Quantum_Conundrum/)
+- [*The Spectrum Retreat*](https://store.steampowered.com/app/763250/The_Spectrum_Retreat/)
+- [*Pneuma: Breath of Life*](https://store.steampowered.com/app/347440/Pneuma_Breath_of_Life/)
+- [*The Ball*](https://store.steampowered.com/app/35460/The_Ball/)
+- [*Magrunner: Dark Pulse*](https://store.steampowered.com/app/209630/Magrunner_Dark_Pulse/)
+- [*ChromaGun*](https://store.steampowered.com/app/408650/ChromaGun/)
+- [*The GoD Unit*](https://store.steampowered.com/app/1204440/The_God_Unit/)
+- [*Gravitas*](https://store.steampowered.com/app/1067310/Gravitas/)
+- [*Hourglass*](https://store.steampowered.com/app/1212410/Hourglass/)
 
 ### Physics, construction, and engineering
 
-- *World of Goo*
-- *Crayon Physics Deluxe*
-- *Fantastic Contraption*
-- *Contraption Maker*
-- *The Incredible Machine*
-- *Poly Bridge series*
-- *Bridge Constructor series*
-- *Besiege*
-- *Crazy Machines*
-- *Armadillo Run*
-- *Algodoo*
-- *Apparatus*
-- *Bad Piggies*
-- *Human: Fall Flat*
-- *JellyCar Worlds*
-- *Mercury Meltdown*
-- *Bridge Project*
-- *Mars First Logistics*
-- *Instruments of Destruction*
-- *Main Assembly*
+- [*World of Goo*](https://store.steampowered.com/app/22000/World_of_Goo/)
+- [*Crayon Physics Deluxe*](https://store.steampowered.com/app/26900/Crayon_Physics_Deluxe/)
+- [*Fantastic Contraption*](https://store.steampowered.com/app/386690/Fantastic_Contraption/)
+- [*Contraption Maker*](https://store.steampowered.com/app/241240/Contraption_Maker/)
+- [*The Incredible Machine*](https://en.wikipedia.org/wiki/The_Incredible_Machine_(series))
+- [*Poly Bridge series*](https://store.steampowered.com/app/367450/Poly_Bridge/)
+- [*Bridge Constructor series*](https://store.steampowered.com/app/250460/Bridge_Constructor/)
+- [*Besiege*](https://store.steampowered.com/app/346010/Besiege/)
+- [*Crazy Machines*](https://store.steampowered.com/app/18420/Crazy_Machines/)
+- [*Armadillo Run*](https://www.armadillorun.com/)
+- [*Algodoo*](https://www.algodoo.com/)
+- [*Apparatus*](https://archive.org/details/com.bithack.apparatus_1.2.1)
+- [*Bad Piggies*](https://en.wikipedia.org/wiki/Bad_Piggies)
+- [*Human: Fall Flat*](https://store.steampowered.com/app/477160/Human_Fall_Flat/)
+- [*JellyCar Worlds*](https://store.steampowered.com/app/1740930/JellyCar_Worlds/)
+- [*Mercury Meltdown*](https://en.wikipedia.org/wiki/Mercury_Meltdown)
+- [*Bridge Project*](https://store.steampowered.com/app/232950/Bridge_Project/)
+- [*Mars First Logistics*](https://store.steampowered.com/app/1532200/Mars_First_Logistics/)
+- [*Instruments of Destruction*](https://store.steampowered.com/app/1428100/Instruments_of_Destruction/)
+- [*Main Assembly*](https://store.steampowered.com/app/1078920/Main_Assembly/)
 
 ### Time manipulation, prediction, and loops
 
-- *Braid*
-- *The Misadventures of P.B. Winterbottom*
-- *The Gardens Between*
-- *Timelie*
-- *Causality*
-- *The Sexy Brutale*
-- *The Entropy Centre*
-- *Chronology*
-- *The Company of Myself*
-- *Cursor\*10*
-- *Life Goes On*
-- *Loop Hero*
-- *Twelve Minutes*
-- *MINIT*
-- *Mars Underground*
+- [*Braid*](https://store.steampowered.com/app/26800/Braid/)
+- [*The Misadventures of P.B. Winterbottom*](https://store.steampowered.com/app/40930/The_Misadventures_of_PB_Winterbottom/)
+- [*The Gardens Between*](https://store.steampowered.com/app/600990/The_Gardens_Between/)
+- [*Timelie*](https://store.steampowered.com/app/1150950/Timelie/)
+- [*Causality*](https://apps.apple.com/us/app/causality/id928945016)
+- [*The Sexy Brutale*](https://store.steampowered.com/app/552590/The_Sexy_Brutale/)
+- [*The Entropy Centre*](https://store.steampowered.com/app/1730590/The_Entropy_Centre/)
+- [*Chronology*](https://store.steampowered.com/app/269330/Chronology/)
+- [*The Company of Myself*](https://en.wikipedia.org/wiki/The_Company_of_Myself)
+- [*Cursor\*10*](https://en.wikipedia.org/wiki/Cursor*10)
+- [*Life Goes On*](https://store.steampowered.com/app/250050/Life_Goes_On_Done_to_Death/)
+- [*Loop Hero*](https://store.steampowered.com/app/1282730/Loop_Hero/)
+- [*Twelve Minutes*](https://store.steampowered.com/app/1097200/Twelve_Minutes/)
+- [*MINIT*](https://store.steampowered.com/app/609490/Minit/)
+- [*Mars Underground*](https://store.steampowered.com/app/837880/Mars_Underground/)
 - *El Sin Nombre*
-- *The Forgotten City*
-- *Vision Soft Reset*
+- [*The Forgotten City*](https://store.steampowered.com/app/874260/The_Forgotten_City/)
+- [*Vision Soft Reset*](https://store.steampowered.com/app/1005450/Vision_Soft_Reset/)
 
 ### Programming, instruction, and automation
 
-- *SpaceChem*
-- *Infinifactory*
-- *TIS-100*
-- *SHENZHEN I/O*
-- *EXAPUNKS*
-- *MOLEK-SYNTEZ*
-- *Opus Magnum*
-- *Human Resource Machine*
-- *7 Billion Humans*
-- *Turing Complete*
-- *while True: learn()*
-- *The Signal State*
-- *Prime Mover*
-- *Silicon Zeroes*
-- *MHRD*
-- *Comet 64*
-- *Virtual Circuit Board*
-- *The Farmer Was Replaced*
-- *Gladiabots*
-- *Autonauts*
-- *Else Heart.Break()*
+- [*SpaceChem*](https://store.steampowered.com/app/92800/SpaceChem/)
+- [*Infinifactory*](https://store.steampowered.com/app/300570/Infinifactory/)
+- [*TIS-100*](https://store.steampowered.com/app/370360/TIS100/)
+- [*SHENZHEN I/O*](https://store.steampowered.com/app/504210/SHENZHEN_IO/)
+- [*EXAPUNKS*](https://store.steampowered.com/app/716490/EXAPUNKS/)
+- [*MOLEK-SYNTEZ*](https://store.steampowered.com/app/1168880/MOLEKSYNTEZ/)
+- [*Opus Magnum*](https://store.steampowered.com/app/558990/Opus_Magnum/)
+- [*Human Resource Machine*](https://store.steampowered.com/app/375820/Human_Resource_Machine/)
+- [*7 Billion Humans*](https://store.steampowered.com/app/792100/7_Billion_Humans/)
+- [*Turing Complete*](https://store.steampowered.com/app/1444480/Turing_Complete/)
+- [*while True: learn()*](https://store.steampowered.com/app/619150/while_True_learn/)
+- [*The Signal State*](https://store.steampowered.com/app/1577620/The_Signal_State/)
+- [*Prime Mover*](https://store.steampowered.com/app/693700/Prime_Mover/)
+- [*Silicon Zeroes*](https://store.steampowered.com/app/684270/Silicon_Zeroes/)
+- [*MHRD*](https://store.steampowered.com/app/576030/MHRD/)
+- [*Comet 64*](https://store.steampowered.com/app/1397290/Comet_64/)
+- [*Virtual Circuit Board*](https://store.steampowered.com/app/1885690/Virtual_Circuit_Board/)
+- [*The Farmer Was Replaced*](https://store.steampowered.com/app/2060160/The_Farmer_Was_Replaced/)
+- [*Gladiabots*](https://store.steampowered.com/app/871930/Gladiabots/)
+- [*Autonauts*](https://store.steampowered.com/app/979120/Autonauts/)
+- [*Else Heart.Break()*](https://store.steampowered.com/app/400110/Else_HeartBreak/)
 
 ### Factory, logistics, and optimization sandboxes
 
-- *Factorio*
-- *shapez*
-- *shapez 2*
-- *Satisfactory*
-- *Dyson Sphere Program*
-- *Mindustry*
-- *Big Pharma*
-- *Factory Town*
-- *Captain of Industry*
-- *Techtonica*
-- *Foundry*
-- *Builderment*
-- *Assembly Line*
-- *Factory Idle*
-- *Production Line*
-- *Automachef*
-- *Good Company*
-- *Kubifaktorium*
-- *Sweet Transit*
-- *InfraSpace*
+- [*Factorio*](https://store.steampowered.com/app/427520/Factorio/)
+- [*shapez*](https://store.steampowered.com/app/1318690/shapez/)
+- [*shapez 2*](https://store.steampowered.com/app/2162800/shapez_2/)
+- [*Satisfactory*](https://store.steampowered.com/app/526870/Satisfactory/)
+- [*Dyson Sphere Program*](https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/)
+- [*Mindustry*](https://store.steampowered.com/app/1127400/Mindustry/)
+- [*Big Pharma*](https://store.steampowered.com/app/344850/Big_Pharma/)
+- [*Factory Town*](https://store.steampowered.com/app/860890/Factory_Town/)
+- [*Captain of Industry*](https://store.steampowered.com/app/1594320/Captain_of_Industry/)
+- [*Techtonica*](https://store.steampowered.com/app/1457320/Techtonica/)
+- [*Foundry*](https://store.steampowered.com/app/983870/FOUNDRY/)
+- [*Builderment*](https://store.steampowered.com/app/2411050/Builderment/)
+- [*Assembly Line*](https://apps.apple.com/us/app/assembly-line/id1339770318)
+- [*Factory Idle*](https://www.kongregate.com/games/baldurans/factory-idle)
+- [*Production Line*](https://store.steampowered.com/app/591370/Production_Line_Car_factory_simulation/)
+- [*Automachef*](https://store.steampowered.com/app/984800/Automachef/)
+- [*Good Company*](https://store.steampowered.com/app/911430/Good_Company/)
+- [*Kubifaktorium*](https://store.steampowered.com/app/898720/Kubifaktorium/)
+- [*Sweet Transit*](https://store.steampowered.com/app/1612770/Sweet_Transit/)
+- [*InfraSpace*](https://store.steampowered.com/app/1511460/InfraSpace/)
 
 ### Turn-based spatial tactics as puzzles
 
-- *Into the Breach*
-- *Desktop Dungeons*
-- *Hoplite*
-- *Cinco Paus*
-- *Imbroglio*
-- *868-HACK*
-- *Auro*
-- *ENYO*
-- *Maze Machina*
-- *Twinfold*
-- *Card Thief*
-- *Pawnbarian*
-- *DROD series*
-- *Fidel Dungeon Rescue*
-- *Slice & Dice*
-- *Snakebird Primer*
-- *Dungeon and Puzzles*
-- *Militia*
-- *Gem Wizards Tactics*
-- *Möbius Front '83*
-- *Fights in Tight Spaces*
+- [*Into the Breach*](https://store.steampowered.com/app/590380/Into_the_Breach/)
+- [*Desktop Dungeons*](https://store.steampowered.com/app/226620/Desktop_Dungeons/)
+- [*Hoplite*](https://apps.apple.com/us/app/hoplite/id782438457)
+- [*Cinco Paus*](https://apps.apple.com/us/app/cinco-paus/id1249999336)
+- [*Imbroglio*](https://apps.apple.com/us/app/imbroglio/id969264934)
+- [*868-HACK*](https://store.steampowered.com/app/274700/868HACK/)
+- [*Auro*](https://store.steampowered.com/app/459680/Auro_A_MonsterBumping_Adventure/)
+- [*ENYO*](https://apps.apple.com/us/app/enyo/id1118353232)
+- [*Maze Machina*](https://tinytouchtales.itch.io/maze-machina)
+- [*Twinfold*](https://store.steampowered.com/app/980880/Twinfold/)
+- [*Card Thief*](https://apps.apple.com/us/app/card-thief/id1186226470)
+- [*Pawnbarian*](https://store.steampowered.com/app/1142080/Pawnbarian/)
+- [*DROD series*](https://store.steampowered.com/app/314330/DROD_Gunthro_and_the_Epic_Blunder/)
+- [*Fidel Dungeon Rescue*](https://store.steampowered.com/app/573170/Fidel_Dungeon_Rescue/)
+- [*Slice & Dice*](https://store.steampowered.com/app/1775490/Slice__Dice/)
+- [*Snakebird Primer*](https://store.steampowered.com/app/1014140/Snakebird_Primer/)
+- [*Dungeon and Puzzles*](https://store.steampowered.com/app/1229060/Dungeon_and_Puzzles/)
+- [*Militia*](https://store.steampowered.com/app/421260/Militia/)
+- [*Gem Wizards Tactics*](https://store.steampowered.com/app/1360270/Gem_Wizards_Tactics/)
+- [*Möbius Front '83*](https://store.steampowered.com/app/1146630/Mbius_Front_83/)
+- [*Fights in Tight Spaces*](https://store.steampowered.com/app/1265820/Fights_in_Tight_Spaces/)
 
 ### Stealth and route-planning puzzles
 
-- *Hitman GO*
-- *Lara Croft GO*
-- *Deus Ex GO*
-- *Gunpoint*
-- *Invisible, Inc.*
-- *Volume*
-- *Timelie*
-- *Robbery Bob*
-- *Sneaky Sneaky*
-- *Serial Cleaner*
-- *The Marvellous Miss Take*
-- *Wintermoor Tactics Club*
-- *The Swindle*
-- *Monaco*
-- *Shadow Tactics: Blades of the Shogun*
+- [*Hitman GO*](https://store.steampowered.com/app/427820/Hitman_GO_Definitive_Edition/)
+- [*Lara Croft GO*](https://store.steampowered.com/app/540840/Lara_Croft_GO/)
+- [*Deus Ex GO*](https://en.wikipedia.org/wiki/Deus_Ex_Go)
+- [*Gunpoint*](https://store.steampowered.com/app/206190/Gunpoint/)
+- [*Invisible, Inc.*](https://store.steampowered.com/app/243970/Invisible_Inc/)
+- [*Volume*](https://store.steampowered.com/app/365770/Volume/)
+- [*Timelie*](https://store.steampowered.com/app/1150950/Timelie/)
+- [*Robbery Bob*](https://store.steampowered.com/app/372960/Robbery_Bob_Man_of_Steal/)
+- [*Sneaky Sneaky*](https://store.steampowered.com/app/328290/Sneaky_Sneaky/)
+- [*Serial Cleaner*](https://store.steampowered.com/app/522210/Serial_Cleaner/)
+- [*The Marvellous Miss Take*](https://store.steampowered.com/app/327310/The_Marvellous_Miss_Take/)
+- [*Wintermoor Tactics Club*](https://store.steampowered.com/app/917840/Wintermoor_Tactics_Club/)
+- [*The Swindle*](https://store.steampowered.com/app/369110/The_Swindle/)
+- [*Monaco*](https://store.steampowered.com/app/113020/Monaco_Whats_Yours_Is_Mine/)
+- [*Shadow Tactics: Blades of the Shogun*](https://store.steampowered.com/app/418240/Shadow_Tactics_Blades_of_the_Shogun/)
 
 ### Puzzle-platformers and ability gating
 
-- *LIMBO*
-- *INSIDE*
-- *COCOON*
-- *FEZ*
-- *Toki Tori 2+*
-- *The Pedestrian*
-- *Braid*
-- *Trine series*
-- *Vessel*
-- *Teslagrad*
-- *Hue*
-- *Thomas Was Alone*
-- *The Company of Myself*
-- *The Swapper*
-- *The Cave*
-- *Unravel*
-- *Unravel Two*
-- *Never Alone*
-- *Shift*
-- *Gateways*
-- *Öoo*
-- *The Fall*
-- *Teslagrad 2*
+- [*LIMBO*](https://store.steampowered.com/app/48000/LIMBO/)
+- [*INSIDE*](https://store.steampowered.com/app/304430/INSIDE/)
+- [*COCOON*](https://store.steampowered.com/app/1497440/COCOON/)
+- [*FEZ*](https://store.steampowered.com/app/224760/FEZ/)
+- [*Toki Tori 2+*](https://store.steampowered.com/app/201420/Toki_Tori_2/)
+- [*The Pedestrian*](https://store.steampowered.com/app/466630/The_Pedestrian/)
+- [*Braid*](https://store.steampowered.com/app/26800/Braid/)
+- [*Trine series*](https://store.steampowered.com/app/35700/Trine_Enchanted_Edition/)
+- [*Vessel*](https://store.steampowered.com/app/108500/Vessel/)
+- [*Teslagrad*](https://store.steampowered.com/app/249590/Teslagrad/)
+- [*Hue*](https://store.steampowered.com/app/383270/Hue/)
+- [*Thomas Was Alone*](https://store.steampowered.com/app/220780/Thomas_Was_Alone/)
+- [*The Company of Myself*](https://en.wikipedia.org/wiki/The_Company_of_Myself)
+- [*The Swapper*](https://store.steampowered.com/app/231160/The_Swapper/)
+- [*The Cave*](https://store.steampowered.com/app/221810/The_Cave/)
+- [*Unravel*](https://store.steampowered.com/app/1225560/Unravel/)
+- [*Unravel Two*](https://store.steampowered.com/app/1225570/Unravel_Two/)
+- [*Never Alone*](https://store.steampowered.com/app/295790/Never_Alone_Kisima_Ingitchuna/)
+- [*Shift*](https://en.wikipedia.org/wiki/Shift_(video_game))
+- [*Gateways*](https://store.steampowered.com/app/216290/Gateways/)
+- [*Öoo*](https://store.steampowered.com/app/2721890/oo/)
+- [*The Fall*](https://store.steampowered.com/app/290770/The_Fall/)
+- [*Teslagrad 2*](https://store.steampowered.com/app/1698220/Teslagrad_2/)
 
 ### Hidden knowledge, metapuzzles, and secret worlds
 
-- *TUNIC*
-- *FEZ*
-- *ANIMAL WELL*
-- *Isles of Sea and Sky*
-- *La-Mulana*
-- *La-Mulana 2*
-- *Void Stranger*
-- *Environmental Station Alpha*
-- *Noita*
-- *Blue Prince*
+- [*TUNIC*](https://store.steampowered.com/app/553420/TUNIC/)
+- [*FEZ*](https://store.steampowered.com/app/224760/FEZ/)
+- [*ANIMAL WELL*](https://store.steampowered.com/app/813230/ANIMAL_WELL/)
+- [*Isles of Sea and Sky*](https://store.steampowered.com/app/1233070/Isles_of_Sea_and_Sky/)
+- [*La-Mulana*](https://store.steampowered.com/app/230700/LaMulana/)
+- [*La-Mulana 2*](https://store.steampowered.com/app/835430/LaMulana_2/)
+- [*Void Stranger*](https://store.steampowered.com/app/2121980/Void_Stranger/)
+- [*Environmental Station Alpha*](https://store.steampowered.com/app/350070/Environmental_Station_Alpha/)
+- [*Noita*](https://store.steampowered.com/app/881100/Noita/)
+- [*Blue Prince*](https://store.steampowered.com/app/1569580/Blue_Prince/)
 - [*Frog Fractions*](http://twinbeard.com/frog-fractions/)
-- *The Black Watchmen*
-- *Pony Island*
-- *Inscryption*
-- *IMSCARED*
-- *OneShot*
-- *A Dark Room*
+- [*The Black Watchmen*](https://store.steampowered.com/app/349220/The_Black_Watchmen/)
+- [*Pony Island*](https://store.steampowered.com/app/405640/Pony_Island/)
+- [*Inscryption*](https://store.steampowered.com/app/1092790/Inscryption/)
+- [*IMSCARED*](https://store.steampowered.com/app/429720/IMSCARED/)
+- [*OneShot*](https://store.steampowered.com/app/420530/OneShot/)
+- [*A Dark Room*](https://store.steampowered.com/app/2460660/A_Dark_Room/)
 - [*Candy Box 2*](https://candybox2.github.io/)
 - [*Notpron*](https://notpron.com/)
-- *The Stone*
+- [*The Stone*](https://en.wikipedia.org/wiki/The_Stone_(video_game))
 
 ### Detective, evidence, and reconstruction
 
-- *Return of the Obra Dinn*
-- *The Case of the Golden Idol*
-- *The Rise of the Golden Idol*
-- *The Roottrees Are Dead*
-- *Her Story*
-- *Unheard*
-- *Paradise Killer*
-- *Scene Investigators*
-- *The Painscreek Killings*
-- *Tangle Tower*
-- *Detective Grimoire*
-- *Duck Detective*
-- *Pentiment*
-- *Shadows of Doubt*
-- *Orwell*
-- *The Infectious Madness of Doctor Dekker*
-- *Contradiction*
-- *Simulacra*
-- *A Hand With Many Fingers*
+- [*Return of the Obra Dinn*](https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/)
+- [*The Case of the Golden Idol*](https://store.steampowered.com/app/1677770/The_Case_of_the_Golden_Idol/)
+- [*The Rise of the Golden Idol*](https://store.steampowered.com/app/2716400/The_Rise_of_the_Golden_Idol/)
+- [*The Roottrees Are Dead*](https://store.steampowered.com/app/2754380/The_Roottrees_are_Dead/)
+- [*Her Story*](https://store.steampowered.com/app/368370/Her_Story/)
+- [*Unheard*](https://store.steampowered.com/app/942970/Unheard/)
+- [*Paradise Killer*](https://store.steampowered.com/app/1160220/Paradise_Killer/)
+- [*Scene Investigators*](https://store.steampowered.com/app/1159830/Scene_Investigators/)
+- [*The Painscreek Killings*](https://store.steampowered.com/app/624270/The_Painscreek_Killings/)
+- [*Tangle Tower*](https://store.steampowered.com/app/359510/Tangle_Tower/)
+- [*Detective Grimoire*](https://store.steampowered.com/app/272600/Detective_Grimoire/)
+- [*Duck Detective*](https://store.steampowered.com/app/2637990/Duck_Detective_The_Secret_Salami/)
+- [*Pentiment*](https://store.steampowered.com/app/1205520/Pentiment/)
+- [*Shadows of Doubt*](https://store.steampowered.com/app/986130/Shadows_of_Doubt/)
+- [*Orwell*](https://store.steampowered.com/app/491950/Orwell_Keeping_an_Eye_On_You/)
+- [*The Infectious Madness of Doctor Dekker*](https://store.steampowered.com/app/545540/The_Infectious_Madness_of_Doctor_Dekker/)
+- [*Contradiction*](https://store.steampowered.com/app/373390/Contradiction_Spot_The_Liar/)
+- [*Simulacra*](https://store.steampowered.com/app/712730/SIMULACRA/)
+- [*A Hand With Many Fingers*](https://store.steampowered.com/app/1229030/A_Hand_With_Many_Fingers/)
 
 ### Language, translation, codes, and cryptography
 
-- *Chants of Sennaar*
-- *Heaven's Vault*
-- *7 Days to End with You*
-- *Sethian*
-- *TUNIC*
-- *FEZ*
-- *Epigraph*
-- *The Gostak*
-- *Cryptmaster*
-- *Cypher*
-- *The Black Watchmen*
-- *Code 7*
-- *Hacknet*
-- *NITE Team 4*
-- *A=B*
+- [*Chants of Sennaar*](https://store.steampowered.com/app/1931770/Chants_of_Sennaar/)
+- [*Heaven's Vault*](https://store.steampowered.com/app/774201/Heavens_Vault/)
+- [*7 Days to End with You*](https://store.steampowered.com/app/1859280/7_Days_to_End_with_You/)
+- [*Sethian*](https://store.steampowered.com/app/432370/Sethian/)
+- [*TUNIC*](https://store.steampowered.com/app/553420/TUNIC/)
+- [*FEZ*](https://store.steampowered.com/app/224760/FEZ/)
+- [*Epigraph*](https://store.steampowered.com/app/2789770/Epigraph/)
+- [*The Gostak*](https://ifdb.org/viewgame?id=w5s3sv43s3p98v45)
+- [*Cryptmaster*](https://store.steampowered.com/app/1885110/Cryptmaster/)
+- [*Cypher*](https://store.steampowered.com/app/746710/Cypher/)
+- [*The Black Watchmen*](https://store.steampowered.com/app/349220/The_Black_Watchmen/)
+- [*Code 7*](https://store.steampowered.com/app/650570/Code_7_A_StoryDriven_Hacking_Adventure/)
+- [*Hacknet*](https://store.steampowered.com/app/365450/Hacknet/)
+- [*NITE Team 4*](https://store.steampowered.com/app/544390/NITE_Team_4__Military_Hacking_Division/)
+- [*A=B*](https://store.steampowered.com/app/1720850/AB/)
 
 ### Word puzzles
 
 - [*Wordle*](https://www.nytimes.com/games/wordle/index.html)
-- *Knotwords*
-- *Typeshift*
-- *SpellTower*
-- *Wurdweb*
-- *Bonza*
-- *Baba Is You*
-- *Letterpress*
-- *Alphabear*
-- *Alphabear 2*
-- *Bookworm*
-- *Bookworm Adventures*
-- *Wordsmyth*
-- *Syllacrostic*
-- *Cinco Paus*
-- *Device 6*
-- *Blackbar*
-- *Epistory*
-- *Typoman*
-- *Lexica*
-- *Wordament*
-- *Boggle*
-- *Codenames*
+- [*Knotwords*](https://store.steampowered.com/app/1963900/Knotwords/)
+- [*Typeshift*](https://apps.apple.com/us/app/typeshift/id1084762137)
+- [*SpellTower*](https://apps.apple.com/us/app/spelltower/id1490605957)
+- [*Wurdweb*](https://store.steampowered.com/app/2185880/wurdweb/)
+- [*Bonza*](https://apps.apple.com/us/app/bonza-word-puzzle/id662053009)
+- [*Baba Is You*](https://store.steampowered.com/app/736260/Baba_Is_You/)
+- [*Letterpress*](https://apps.apple.com/us/app/letterpress-word-game/id526619424)
+- [*Alphabear*](https://store.steampowered.com/app/644080/Alphabear_Hardcover_Edition/)
+- [*Alphabear 2*](https://spryfox.com/our-games/alphabear2/)
+- [*Bookworm*](https://en.wikipedia.org/wiki/Bookworm_(video_game))
+- [*Bookworm Adventures*](https://en.wikipedia.org/wiki/Bookworm_Adventures)
+- [*Wordsmyth*](https://apps.apple.com/us/app/wordsmyth-calm-word-play/id1534959553)
+- [*Syllacrostic*](https://www.puzzmo.com/game/syllacrostic)
+- [*Cinco Paus*](https://apps.apple.com/us/app/cinco-paus/id1249999336)
+- [*Device 6*](https://apps.apple.com/us/app/device-6/id680366065)
+- [*Blackbar*](https://apps.apple.com/us/app/blackbar/id672002602)
+- [*Epistory*](https://store.steampowered.com/app/398850/Epistory__Typing_Chronicles/)
+- [*Typoman*](https://store.steampowered.com/app/336240/Typoman/)
+- [*Lexica*](https://store.steampowered.com/app/306680/Lexica/)
+- [*Wordament*](https://apps.apple.com/us/app/microsoft-wordament/id580935508)
+- [*Boggle*](https://apps.apple.com/us/app/boggle-with-friends-word-game/id1197041040)
+- [*Codenames*](https://en.wikipedia.org/wiki/Codenames_(board_game))
 
 ### Number, nonogram, and pencil-puzzle videogames
 
-- *Good Sudoku*
+- [*Good Sudoku*](https://apps.apple.com/us/app/good-sudoku-by-zach-gage/id1489118195)
 - [*Cracking the Cryptic*](https://www.crackingthecryptic.com/)
-- *Picross series*
-- *Picross 3D*
-- *Picross 3D: Round 2*
-- *Paint it Back*
-- *Pictopix*
-- *Murder by Numbers*
-- *The Zachtronics Solitaire Collection*
+- [*Picross series*](https://en.wikipedia.org/wiki/Picross)
+- [*Picross 3D*](https://en.wikipedia.org/wiki/Picross_3D)
+- [*Picross 3D: Round 2*](https://en.wikipedia.org/wiki/Picross_3D:_Round_2)
+- [*Paint it Back*](https://store.steampowered.com/app/385250/Paint_it_Back/)
+- [*Pictopix*](https://store.steampowered.com/app/568320/Pictopix/)
+- [*Murder by Numbers*](https://store.steampowered.com/app/1140290/Murder_by_Numbers/)
+- [*The Zachtronics Solitaire Collection*](https://store.steampowered.com/app/1988540/The_Zachtronics_Solitaire_Collection/)
 - [Simon Tatham's Portable Puzzle Collection](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/)
-- *Sudoku Universe*
-- *Hexologic*
-- *Globesweeper*
-- *SquareCells*
-- *CrossCells*
-- *Nonograms Katana*
-- *Logic Pic*
-- *PictoQuest*
-- *Voxelgram*
-- *Everyday Genius: SquareLogic*
-- *Kakuro*
-- *Desert Golfing*
+- [*Sudoku Universe*](https://store.steampowered.com/app/733070/Sudoku_Universe/)
+- [*Hexologic*](https://store.steampowered.com/app/785890/Hexologic/)
+- [*Globesweeper*](https://store.steampowered.com/app/982220/Globesweeper/)
+- [*SquareCells*](https://store.steampowered.com/app/336410/SquareCells/)
+- [*CrossCells*](https://store.steampowered.com/app/632000/CrossCells/)
+- [*Nonograms Katana*](https://apps.apple.com/us/app/nonograms-katana/id1037710023)
+- [*Logic Pic*](https://apps.apple.com/us/app/nonogram-iq-logic-pic-puzzle/id867654947)
+- [*PictoQuest*](https://store.steampowered.com/app/1014040/PictoQuest/)
+- [*Voxelgram*](https://store.steampowered.com/app/1158470/Voxelgram/)
+- [*Everyday Genius: SquareLogic*](https://store.steampowered.com/app/32150/Everyday_Genius_SquareLogic/)
+- [*Kakuro*](https://en.wikipedia.org/wiki/Kakuro)
+- [*Desert Golfing*](https://store.steampowered.com/app/1113820/Desert_Golfing/)
 
 ### Compact number and gesture systems
 
-- *Threes!*
-- *2048*
-- *Drop7*
+- [*Threes!*](https://store.steampowered.com/app/1818570/Threes/)
+- [*2048*](https://apps.apple.com/us/app/2048-by-gabriele-cirulli/id868076805)
+- [*Drop7*](https://en.wikipedia.org/wiki/Drop7)
 - *Six!*
-- *Okay?*
+- [*Okay?*](https://apps.apple.com/us/app/okay/id962050549)
 - *rop*
-- *Two Dots*
-- *Dots*
-- *Kami*
-- *Kami 2*
-- *Rules!*
-- *Hundreds*
-- *Eliss*
-- *Strata*
-- *Quell series*
-- *Puzzlejuice*
-- *Favo!*
-- *Numbo Jumbo*
-- *Imago*
+- [*Two Dots*](https://apps.apple.com/us/app/two-dots-connect-the-colors/id880178264)
+- [*Dots*](https://en.wikipedia.org/wiki/Dots_(video_game))
+- [*Kami*](https://www.stateofplaygames.com/kami/)
+- [*Kami 2*](https://store.steampowered.com/app/3414340/KAMI_2/)
+- [*Rules!*](https://apps.apple.com/us/app/rules/id840811083)
+- [*Hundreds*](https://apps.apple.com/us/app/hundreds/id493536432)
+- [*Eliss*](https://en.wikipedia.org/wiki/Eliss)
+- [*Strata*](https://store.steampowered.com/app/286380/Strata/)
+- [*Quell series*](https://store.steampowered.com/app/344480/Quell/)
+- [*Puzzlejuice*](https://www.puzzlejuicegame.com/)
+- [*Favo!*](https://store.steampowered.com/app/1107510/Favo/)
+- [*Numbo Jumbo*](https://www.giantbomb.com/numbo-jumbo/3030-56685/)
+- [*Imago*](http://www.imago-game.com/)
 - *Even Up*
 
 ### Tile matching, match-three, and chain reactions
 
-- *Bejeweled*
-- *Puzzle Quest*
-- *Gems of War*
-- *Grindstone*
-- *You Must Build a Boat*
-- *10000000*
-- *Ticket to Earth*
-- *Might & Magic: Clash of Heroes*
-- *Ironcast*
-- *Tumblestone*
-- *Zoo Keeper*
-- *Triple Town*
-- *Hero Emblems*
-- *HuniePop*
-- *Petal Crash*
-- *Magical Drop*
-- *Puzzle Bobble/Bust-a-Move*
-- *Chuzzle*
-- *Tidalis*
-- *Gyromancer*
+- [*Bejeweled*](https://store.steampowered.com/app/78000/Bejeweled_3/)
+- [*Puzzle Quest*](https://store.steampowered.com/app/12500/PuzzleQuest_Challenge_of_the_Warlords/)
+- [*Gems of War*](https://store.steampowered.com/app/329110/Gems_of_War__Puzzle_RPG/)
+- [*Grindstone*](https://store.steampowered.com/app/1818690/Grindstone/)
+- [*You Must Build a Boat*](https://store.steampowered.com/app/290890/You_Must_Build_A_Boat/)
+- [*10000000*](https://store.steampowered.com/app/227580/10000000/)
+- [*Ticket to Earth*](https://store.steampowered.com/app/636390/Ticket_to_Earth/)
+- [*Might & Magic: Clash of Heroes*](https://store.steampowered.com/app/2213300/Might__Magic_Clash_of_Heroes__Definitive_Edition/)
+- [*Ironcast*](https://store.steampowered.com/app/327670/Ironcast/)
+- [*Tumblestone*](https://store.steampowered.com/app/269710/Tumblestone/)
+- [*Zoo Keeper*](https://en.wikipedia.org/wiki/Zoo_Keeper_(video_game))
+- [*Triple Town*](https://store.steampowered.com/app/209950/Triple_Town/)
+- [*Hero Emblems*](https://apps.apple.com/us/app/hero-emblems/id645797558)
+- [*HuniePop*](https://store.steampowered.com/app/339800/HuniePop/)
+- [*Petal Crash*](https://store.steampowered.com/app/1211110/Petal_Crash/)
+- [*Magical Drop*](https://store.steampowered.com/app/220860/Magical_Drop_V/)
+- [*Puzzle Bobble/Bust-a-Move*](https://store.steampowered.com/app/1913620/Puzzle_Bobble2XBUSTAMOVE2_Arcade_Edition__Puzzle_Bobble3BUSTAMOVE3_STribute/)
+- [*Chuzzle*](https://store.steampowered.com/app/3310/Chuzzle_Deluxe/)
+- [*Tidalis*](https://store.steampowered.com/app/40420/Tidalis/)
+- [*Gyromancer*](https://store.steampowered.com/app/23380/Gyromancer/)
 
 ### Falling-block and real-time action puzzles
 
-- *Tetris*
-- *Puyo Puyo*
-- *Panel de Pon / Tetris Attack / Puzzle League*
-- *Dr. Mario*
-- *Lumines*
-- *Meteos*
-- *Puzzle Bobble*
-- *Magical Drop*
-- *Petal Crash*
-- *Mixolumia*
-- *Crossniq+*
-- *Tumblestone*
-- *Super Puzzle Fighter II Turbo*
-- *Money Puzzle Exchanger*
-- *Quarth*
-- *Tricky Towers*
-- *Tetris Effect*
+- [*Tetris*](https://store.steampowered.com/app/3180240/Tetris_Forever/)
+- [*Puyo Puyo*](https://store.steampowered.com/app/546050/Puyo_PuyoTetris/)
+- [*Panel de Pon / Tetris Attack / Puzzle League*](https://en.wikipedia.org/wiki/Tetris_Attack)
+- [*Dr. Mario*](https://en.wikipedia.org/wiki/Dr._Mario)
+- [*Lumines*](https://store.steampowered.com/app/851670/LUMINES_REMASTERED/)
+- [*Meteos*](https://en.wikipedia.org/wiki/Meteos)
+- [*Puzzle Bobble*](https://store.steampowered.com/app/1913620/Puzzle_Bobble2XBUSTAMOVE2_Arcade_Edition__Puzzle_Bobble3BUSTAMOVE3_STribute/)
+- [*Magical Drop*](https://store.steampowered.com/app/220860/Magical_Drop_V/)
+- [*Petal Crash*](https://store.steampowered.com/app/1211110/Petal_Crash/)
+- [*Mixolumia*](https://store.steampowered.com/app/1414020/Mixolumia/)
+- [*Crossniq+*](https://store.steampowered.com/app/1128180/CROSSNIQ/)
+- [*Tumblestone*](https://store.steampowered.com/app/269710/Tumblestone/)
+- [*Super Puzzle Fighter II Turbo*](https://store.steampowered.com/app/1842983/Capcom_Arcade_2nd_Stadium_Super_Puzzle_Fighter_II_Turbo/)
+- [*Money Puzzle Exchanger*](https://en.wikipedia.org/wiki/Money_Puzzle_Exchanger)
+- [*Quarth*](https://en.wikipedia.org/wiki/Quarth)
+- [*Tricky Towers*](https://store.steampowered.com/app/437920/Tricky_Towers/)
+- [*Tetris Effect*](https://store.steampowered.com/app/1003590/Tetris_Effect_Connected/)
 
 ### Point-and-click and inventory adventures
 
-- *The Secret of Monkey Island*
-- *Monkey Island 2*
-- *Day of the Tentacle*
-- *Grim Fandango*
-- *Machinarium*
-- *Samorost*
-- *Broken Sword*
-- *Thimbleweed Park*
-- *Full Throttle*
-- *Indiana Jones and the Fate of Atlantis*
-- *The Dig*
-- *Gabriel Knight*
-- *The Longest Journey*
-- *Syberia*
-- *Kathy Rain*
-- *Unavowed*
-- *Technobabylon*
-- *Primordia*
-- *Deponia*
-- *Botanicula*
-- *Dropsy*
-- *The Excavation of Hob's Barrow*
+- [*The Secret of Monkey Island*](https://store.steampowered.com/app/32360/The_Secret_of_Monkey_Island_Special_Edition/)
+- [*Monkey Island 2*](https://store.steampowered.com/app/32460/Monkey_Island_2_Special_Edition_LeChucks_Revenge/)
+- [*Day of the Tentacle*](https://store.steampowered.com/app/388210/Day_of_the_Tentacle_Remastered/)
+- [*Grim Fandango*](https://store.steampowered.com/app/316790/Grim_Fandango_Remastered/)
+- [*Machinarium*](https://store.steampowered.com/app/40700/Machinarium/)
+- [*Samorost*](https://store.steampowered.com/app/421120/Samorost_3/)
+- [*Broken Sword*](https://store.steampowered.com/app/57640/Broken_Sword_Directors_Cut/)
+- [*Thimbleweed Park*](https://store.steampowered.com/app/569860/Thimbleweed_Park/)
+- [*Full Throttle*](https://store.steampowered.com/app/228360/Full_Throttle_Remastered/)
+- [*Indiana Jones and the Fate of Atlantis*](https://store.steampowered.com/app/6010/Indiana_Jones_and_the_Fate_of_Atlantis/)
+- [*The Dig*](https://store.steampowered.com/app/6040/The_Dig/)
+- [*Gabriel Knight*](https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers_20th_Anniversary_Edition/)
+- [*The Longest Journey*](https://store.steampowered.com/app/6310/The_Longest_Journey/)
+- [*Syberia*](https://store.steampowered.com/app/46500/Syberia/)
+- [*Kathy Rain*](https://store.steampowered.com/app/370910/Kathy_Rain/)
+- [*Unavowed*](https://store.steampowered.com/app/336140/Unavowed/)
+- [*Technobabylon*](https://store.steampowered.com/app/307580/Technobabylon/)
+- [*Primordia*](https://store.steampowered.com/app/227000/Primordia/)
+- [*Deponia*](https://store.steampowered.com/app/214340/Deponia/)
+- [*Botanicula*](https://store.steampowered.com/app/207690/Botanicula/)
+- [*Dropsy*](https://store.steampowered.com/app/274350/Dropsy/)
+- [*The Excavation of Hob's Barrow*](https://store.steampowered.com/app/1182310/The_Excavation_of_Hobs_Barrow/)
 
 ### Escape rooms and linked puzzle adventures
 
-- *Escape Simulator*
-- *Escape Academy*
-- *The Room VR: A Dark Matter*
-- *Zero Escape: The Nonary Games*
-- *Rusty Lake / Cube Escape series*
-- *The Crimson Room*
-- *MOTAS*
-- *Submachine*
-- *The Forgotten Hill series*
-- *Forever Lost*
-- *Meridian 157*
-- *Tiny Room Stories*
-- *Palindrome Syndrome*
-- *Regular Factory*
-- *Tested on Humans*
-- *Escape Memoirs*
-- *We Were Here series*
-- *The Past Within*
-- *Rooms & Exits*
+- [*Escape Simulator*](https://store.steampowered.com/app/1435790/Escape_Simulator/)
+- [*Escape Academy*](https://store.steampowered.com/app/1812090/Escape_Academy/)
+- [*The Room VR: A Dark Matter*](https://store.steampowered.com/app/1104380/The_Room_VR_A_Dark_Matter/)
+- [*Zero Escape: The Nonary Games*](https://store.steampowered.com/app/477740/Zero_Escape_The_Nonary_Games/)
+- [*Rusty Lake / Cube Escape series*](https://store.steampowered.com/app/1292940/Cube_Escape_Collection/)
+- [*The Crimson Room*](https://en.wikipedia.org/wiki/Crimson_Room)
+- [*MOTAS*](https://en.wikipedia.org/wiki/MOTAS)
+- [*Submachine*](https://store.steampowered.com/app/1564790/Submachine_Legacy/)
+- [*The Forgotten Hill series*](https://store.steampowered.com/app/1133930/Forgotten_Hill_Disillusion/)
+- [*Forever Lost*](https://store.steampowered.com/app/1662700/Forever_Lost/)
+- [*Meridian 157*](https://store.steampowered.com/app/1458900/Meridian_157_Prologue/)
+- [*Tiny Room Stories*](https://store.steampowered.com/app/1259640/Tiny_Room_Stories_Town_Mystery/)
+- [*Palindrome Syndrome*](https://store.steampowered.com/app/1374290/Palindrome_Syndrome_Escape_Room/)
+- [*Regular Factory*](https://store.steampowered.com/app/1415410/Regular_Factory_Escape_Room/)
+- [*Tested on Humans*](https://store.steampowered.com/app/1483780/Tested_on_Humans_Escape_Room/)
+- [*Escape Memoirs*](https://store.steampowered.com/app/2121160/Escape_Memoirs_Mini_Stories/)
+- [*We Were Here series*](https://store.steampowered.com/app/582500/We_Were_Here/)
+- [*The Past Within*](https://store.steampowered.com/app/1515210/The_Past_Within/)
+- [*Rooms & Exits*](https://play.google.com/store/apps/details?id=com.webelinx.Rooms.Exits.EscapeRoom.FreeEscapeGames)
 
 ### Cooperative and asymmetric communication
 
-- *Keep Talking and Nobody Explodes*
-- *We Were Here series*
-- *Portal 2 co-op*
-- *Tick Tock: A Tale for Two*
-- *Operation: Tango*
-- *The Past Within*
-- *It Takes Two*
-- *Death Squared*
-- *BOKURA*
-- *ibb & obb*
-- *Pode*
-- *Unravel Two*
-- *KeyWe*
-- *Shift Happens*
-- *PHOGS!*
-- *Biped*
-- *39 Days to Mars*
-- *Knights and Bikes*
-- *Kalimba*
-- *Unsolved Case*
-- *Escape Academy*
+- [*Keep Talking and Nobody Explodes*](https://store.steampowered.com/app/341800/Keep_Talking_and_Nobody_Explodes/)
+- [*We Were Here series*](https://store.steampowered.com/app/582500/We_Were_Here/)
+- [*Portal 2 co-op*](https://store.steampowered.com/app/620/Portal_2/)
+- [*Tick Tock: A Tale for Two*](https://store.steampowered.com/app/790740/Tick_Tock_A_Tale_for_Two/)
+- [*Operation: Tango*](https://store.steampowered.com/app/1335790/Operation_Tango/)
+- [*The Past Within*](https://store.steampowered.com/app/1515210/The_Past_Within/)
+- [*It Takes Two*](https://store.steampowered.com/app/1426210/It_Takes_Two/)
+- [*Death Squared*](https://store.steampowered.com/app/471810/Death_Squared/)
+- [*BOKURA*](https://store.steampowered.com/app/1801110/BOKURA/)
+- [*ibb & obb*](https://store.steampowered.com/app/95400/ibb__obb/)
+- [*Pode*](https://store.steampowered.com/app/944080/Pode/)
+- [*Unravel Two*](https://store.steampowered.com/app/1225570/Unravel_Two/)
+- [*KeyWe*](https://store.steampowered.com/app/1242980/KeyWe/)
+- [*Shift Happens*](https://store.steampowered.com/app/359840/Shift_Happens/)
+- [*PHOGS!*](https://store.steampowered.com/app/850320/PHOGS/)
+- [*Biped*](https://store.steampowered.com/app/1071870/Biped/)
+- [*39 Days to Mars*](https://store.steampowered.com/app/504920/39_Days_to_Mars/)
+- [*Knights and Bikes*](https://store.steampowered.com/app/592480/Knights_And_Bikes/)
+- [*Kalimba*](https://store.steampowered.com/app/324140/Kalimba/)
+- [*Unsolved Case*](https://store.steampowered.com/app/2084050/Unsolved_Case/)
+- [*Escape Academy*](https://store.steampowered.com/app/1812090/Escape_Academy/)
 
 ### Audio and rhythm puzzles
 
-- *Rhythm Doctor*
-- *A Dance of Fire and Ice*
-- *Crypt of the NecroDancer*
-- *FRACT OSC*
-- *Auditorium*
-- *Circuits*
-- *Papa Sangre*
-- *The Nightjar*
-- *Blind Drive*
-- *The Vale: Shadow of the Crown*
-- *Sound Shapes*
-- *Wandersong*
-- *Melatonin*
-- *Thumper*
-- *Beat Sneak Bandit*
-- *Hexagroove*
-- *Rytmos*
-- *Patapon*
-- *Klang*
-- *Everhood*
+- [*Rhythm Doctor*](https://store.steampowered.com/app/774181/Rhythm_Doctor/)
+- [*A Dance of Fire and Ice*](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/)
+- [*Crypt of the NecroDancer*](https://store.steampowered.com/app/247080/Crypt_of_the_NecroDancer/)
+- [*FRACT OSC*](https://store.steampowered.com/app/243220/FRACT_OSC/)
+- [*Auditorium*](https://store.steampowered.com/app/205870/Auditorium/)
+- [*Circuits*](https://store.steampowered.com/app/282760/Circuits/)
+- [*Papa Sangre*](https://en.wikipedia.org/wiki/Papa_Sangre)
+- [*The Nightjar*](https://www.mobygames.com/game/53845/the-nightjar/)
+- [*Blind Drive*](https://store.steampowered.com/app/1300600/Blind_Drive/)
+- [*The Vale: Shadow of the Crown*](https://store.steampowered.com/app/989790/The_Vale_Shadow_of_the_Crown/)
+- [*Sound Shapes*](https://en.wikipedia.org/wiki/Sound_Shapes)
+- [*Wandersong*](https://store.steampowered.com/app/530320/Wandersong/)
+- [*Melatonin*](https://store.steampowered.com/app/1585220/Melatonin/)
+- [*Thumper*](https://store.steampowered.com/app/356400/Thumper/)
+- [*Beat Sneak Bandit*](https://en.wikipedia.org/wiki/Beat_Sneak_Bandit)
+- [*Hexagroove*](https://store.steampowered.com/app/1396140/Hexagroove_Tactical_DJ/)
+- [*Rytmos*](https://store.steampowered.com/app/1634220/Rytmos/)
+- [*Patapon*](https://store.steampowered.com/app/2383200/PATAPON_12_REPLAY/)
+- [*Klang*](https://store.steampowered.com/app/412660/Klang/)
+- [*Everhood*](https://store.steampowered.com/app/1229380/Everhood/)
 
 ### Narrative-form and interface puzzles
 
-- *Gorogoa*
-- *Device 6*
-- *Storyteller*
-- *There Is No Game: Wrong Dimension*
-- *OneShot*
-- *Florence*
-- *Her Story*
-- *Telling Lies*
-- *Blackbar*
-- *A Normal Lost Phone*
-- *Another Lost Phone*
-- *Simulacra*
-- *Orwell*
-- *Hypnospace Outlaw*
-- *Emily Is Away*
-- *Digital: A Love Story*
-- *Immortality*
-- *Genesis Noir*
-- *Before Your Eyes*
+- [*Gorogoa*](https://store.steampowered.com/app/557600/Gorogoa/)
+- [*Device 6*](https://apps.apple.com/us/app/device-6/id680366065)
+- [*Storyteller*](https://store.steampowered.com/app/1624540/Storyteller/)
+- [*There Is No Game: Wrong Dimension*](https://store.steampowered.com/app/1241700/There_Is_No_Game_Wrong_Dimension/)
+- [*OneShot*](https://store.steampowered.com/app/420530/OneShot/)
+- [*Florence*](https://store.steampowered.com/app/1102130/Florence/)
+- [*Her Story*](https://store.steampowered.com/app/368370/Her_Story/)
+- [*Telling Lies*](https://store.steampowered.com/app/762830/Telling_Lies/)
+- [*Blackbar*](https://apps.apple.com/us/app/blackbar/id672002602)
+- [*A Normal Lost Phone*](https://store.steampowered.com/app/523210/A_Normal_Lost_Phone/)
+- [*Another Lost Phone*](https://store.steampowered.com/app/689910/Another_Lost_Phone_Lauras_Story/)
+- [*Simulacra*](https://store.steampowered.com/app/712730/SIMULACRA/)
+- [*Orwell*](https://store.steampowered.com/app/491950/Orwell_Keeping_an_Eye_On_You/)
+- [*Hypnospace Outlaw*](https://store.steampowered.com/app/844590/Hypnospace_Outlaw/)
+- [*Emily Is Away*](https://store.steampowered.com/app/417860/Emily_is_Away/)
+- [*Digital: A Love Story*](https://scoutshonour.com/digital/)
+- [*Immortality*](https://store.steampowered.com/app/1350200/IMMORTALITY/)
+- [*Genesis Noir*](https://store.steampowered.com/app/735290/Genesis_Noir/)
+- [*Before Your Eyes*](https://store.steampowered.com/app/1082430/Before_Your_Eyes/)
 
 ### Horror puzzles
 
-- *Resident Evil*
-- *Resident Evil 2*
-- *Silent Hill*
-- *Silent Hill 2*
-- *Silent Hill 3*
-- *Amnesia: The Dark Descent*
-- *SOMA*
-- *SIGNALIS*
-- *Lorelei and the Laser Eyes*
-- *Inscryption*
-- *The Tartarus Key*
-- *Crow Country*
-- *Tormented Souls*
-- *Alone in the Dark*
-- *Fatal Frame*
-- *Detention*
-- *The Cat Lady*
-- *Little Nightmares*
-- *Little Nightmares II*
-- *DARQ*
-- *Who's Lila?*
-- *Stories Untold*
-- *Homebody*
-- *At Dead of Night*
+- [*Resident Evil*](https://store.steampowered.com/app/304240/Resident_Evil/)
+- [*Resident Evil 2*](https://store.steampowered.com/app/883710/Resident_Evil_2/)
+- [*Silent Hill*](https://en.wikipedia.org/wiki/Silent_Hill_(video_game))
+- [*Silent Hill 2*](https://store.steampowered.com/app/2124490/SILENT_HILL_2/)
+- [*Silent Hill 3*](https://en.wikipedia.org/wiki/Silent_Hill_3)
+- [*Amnesia: The Dark Descent*](https://store.steampowered.com/app/57300/Amnesia_The_Dark_Descent/)
+- [*SOMA*](https://store.steampowered.com/app/282140/SOMA/)
+- [*SIGNALIS*](https://store.steampowered.com/app/1262350/SIGNALIS/)
+- [*Lorelei and the Laser Eyes*](https://store.steampowered.com/app/2008920/Lorelei_and_the_Laser_Eyes/)
+- [*Inscryption*](https://store.steampowered.com/app/1092790/Inscryption/)
+- [*The Tartarus Key*](https://store.steampowered.com/app/1431850/The_Tartarus_Key/)
+- [*Crow Country*](https://store.steampowered.com/app/1996010/Crow_Country/)
+- [*Tormented Souls*](https://store.steampowered.com/app/1367590/Tormented_Souls/)
+- [*Alone in the Dark*](https://store.steampowered.com/app/1310410/Alone_in_the_Dark/)
+- [*Fatal Frame*](https://store.steampowered.com/app/1732190/FATAL_FRAME__PROJECT_ZERO_Maiden_of_Black_Water/)
+- [*Detention*](https://store.steampowered.com/app/555220/Detention/)
+- [*The Cat Lady*](https://store.steampowered.com/app/253110/The_Cat_Lady/)
+- [*Little Nightmares*](https://store.steampowered.com/app/424840/Little_Nightmares/)
+- [*Little Nightmares II*](https://store.steampowered.com/app/860510/Little_Nightmares_II/)
+- [*DARQ*](https://store.steampowered.com/app/433550/DARQ_Complete_Edition/)
+- [*Who's Lila?*](https://store.steampowered.com/app/1697700/Whos_Lila/)
+- [*Stories Untold*](https://store.steampowered.com/app/558420/Stories_Untold/)
+- [*Homebody*](https://store.steampowered.com/app/1959350/Homebody/)
+- [*At Dead of Night*](https://store.steampowered.com/app/1450830/At_Dead_Of_Night/)
 
 ### Card, deck, and dice puzzles
 
-- *Card Crawl*
-- *Card Thief*
-- *Solitairica*
-- *The Zachtronics Solitaire Collection*
-- *Inscryption*
-- *Dicey Dungeons*
-- *Slice & Dice*
-- *Faeria*
-- *Meteorfall*
-- *Night of the Full Moon*
-- *Guild of Dungeoneering*
-- *Card Quest*
-- *Iris and the Giant*
-- *Ring of Pain*
-- *Signs of the Sojourner*
-- *Cultist Simulator*
-- *The Solitaire Conspiracy*
-- *Regency Solitaire*
+- [*Card Crawl*](https://store.steampowered.com/app/745000/Card_Crawl/)
+- [*Card Thief*](https://apps.apple.com/us/app/card-thief/id1186226470)
+- [*Solitairica*](https://store.steampowered.com/app/463980/Solitairica/)
+- [*The Zachtronics Solitaire Collection*](https://store.steampowered.com/app/1988540/The_Zachtronics_Solitaire_Collection/)
+- [*Inscryption*](https://store.steampowered.com/app/1092790/Inscryption/)
+- [*Dicey Dungeons*](https://store.steampowered.com/app/861540/Dicey_Dungeons/)
+- [*Slice & Dice*](https://store.steampowered.com/app/1775490/Slice__Dice/)
+- [*Faeria*](https://store.steampowered.com/app/397060/Faeria/)
+- [*Meteorfall*](https://store.steampowered.com/app/1073320/Meteorfall_Krumits_Tale/)
+- [*Night of the Full Moon*](https://store.steampowered.com/app/769560/Night_of_Full_Moon/)
+- [*Guild of Dungeoneering*](https://store.steampowered.com/app/317820/Guild_of_Dungeoneering_Ultimate_Edition/)
+- [*Card Quest*](https://store.steampowered.com/app/493080/Card_Quest/)
+- [*Iris and the Giant*](https://store.steampowered.com/app/1127610/Iris_and_the_Giant/)
+- [*Ring of Pain*](https://store.steampowered.com/app/998740/Ring_of_Pain/)
+- [*Signs of the Sojourner*](https://store.steampowered.com/app/1058690/Signs_of_the_Sojourner/)
+- [*Cultist Simulator*](https://store.steampowered.com/app/718670/Cultist_Simulator/)
+- [*The Solitaire Conspiracy*](https://store.steampowered.com/app/1424980/The_Solitaire_Conspiracy/)
+- [*Regency Solitaire*](https://store.steampowered.com/app/351090/Regency_Solitaire/)
 
 ### VR and embodied spatial puzzles
 
-- *The Last Clockwinder*
-- *A Fisherman's Tale*
-- *Another Fisherman's Tale*
-- *I Expect You To Die series*
-- *The Room VR: A Dark Matter*
-- *Cubism*
-- *Puzzling Places*
-- *Statik*
-- *Red Matter*
-- *Red Matter 2*
-- *Shadow Point*
-- *Maskmaker*
-- *Floor Plan*
-- *Floor Plan 2*
-- *Time Stall*
-- *Transpose*
-- *FORM*
-- *The Gallery*
-- *Wanderer*
-- *Budget Cuts*
+- [*The Last Clockwinder*](https://store.steampowered.com/app/1755100/The_Last_Clockwinder/)
+- [*A Fisherman's Tale*](https://store.steampowered.com/app/559330/A_Fishermans_Tale/)
+- [*Another Fisherman's Tale*](https://store.steampowered.com/app/2096570/Another_Fishermans_Tale/)
+- [*I Expect You To Die series*](https://store.steampowered.com/app/587430/I_Expect_You_To_Die/)
+- [*The Room VR: A Dark Matter*](https://store.steampowered.com/app/1104380/The_Room_VR_A_Dark_Matter/)
+- [*Cubism*](https://store.steampowered.com/app/804530/Cubism/)
+- [*Puzzling Places*](https://store.steampowered.com/app/1480490/Puzzling_Places/)
+- [*Statik*](https://www.playstation.com/en-us/games/statik/)
+- [*Red Matter*](https://store.steampowered.com/app/966680/Red_Matter/)
+- [*Red Matter 2*](https://store.steampowered.com/app/2081470/Red_Matter_2/)
+- [*Shadow Point*](https://www.meta.com/experiences/shadow-point/2088119334554800/)
+- [*Maskmaker*](https://store.steampowered.com/app/1337530/Maskmaker/)
+- [*Floor Plan*](https://store.steampowered.com/app/673060/Floor_Plan_VR/)
+- [*Floor Plan 2*](https://store.steampowered.com/app/1534850/Floor_Plan_2/)
+- [*Time Stall*](https://www.meta.com/experiences/time-stall/2055554051161375/)
+- [*Transpose*](https://store.steampowered.com/app/835950/Transpose/)
+- [*FORM*](https://store.steampowered.com/app/408520/FORM/)
+- [*The Gallery*](https://store.steampowered.com/app/270130/The_Gallery__Episode_1_Call_of_the_Starseed/)
+- [*Wanderer*](https://store.steampowered.com/app/1599560/Wanderer/)
+- [*Budget Cuts*](https://store.steampowered.com/app/400940/Budget_Cuts/)
 
 ### Open-ended construction and multiple-solution puzzles
 
-- *Opus Magnum*
-- *Infinifactory*
-- *Fantastic Contraption*
-- *Besiege*
-- *Baba Is You*
-- *Patrick's Parabox*
-- *Mario vs. Donkey Kong: Tipping Stars*
-- *Super Mario Maker*
-- *Super Mario Maker 2*
-- *Contraption Maker*
-- *Dreams*
-- *LittleBigPlanet*
-- *Levelhead*
-- *Ultimate Chicken Horse*
-- *Poly Bridge*
-- *Main Assembly*
-- *Algodoo*
+- [*Opus Magnum*](https://store.steampowered.com/app/558990/Opus_Magnum/)
+- [*Infinifactory*](https://store.steampowered.com/app/300570/Infinifactory/)
+- [*Fantastic Contraption*](https://store.steampowered.com/app/386690/Fantastic_Contraption/)
+- [*Besiege*](https://store.steampowered.com/app/346010/Besiege/)
+- [*Baba Is You*](https://store.steampowered.com/app/736260/Baba_Is_You/)
+- [*Patrick's Parabox*](https://store.steampowered.com/app/1260520/Patricks_Parabox/)
+- [*Mario vs. Donkey Kong: Tipping Stars*](https://en.wikipedia.org/wiki/Mario_vs._Donkey_Kong:_Tipping_Stars)
+- [*Super Mario Maker*](https://en.wikipedia.org/wiki/Super_Mario_Maker)
+- [*Super Mario Maker 2*](https://en.wikipedia.org/wiki/Super_Mario_Maker_2)
+- [*Contraption Maker*](https://store.steampowered.com/app/241240/Contraption_Maker/)
+- [*Dreams*](https://en.wikipedia.org/wiki/Dreams_(video_game))
+- [*LittleBigPlanet*](https://en.wikipedia.org/wiki/LittleBigPlanet)
+- [*Levelhead*](https://store.steampowered.com/app/792710/Levelhead_Platformer_Maker/)
+- [*Ultimate Chicken Horse*](https://store.steampowered.com/app/386940/Ultimate_Chicken_Horse/)
+- [*Poly Bridge*](https://store.steampowered.com/app/367450/Poly_Bridge/)
+- [*Main Assembly*](https://store.steampowered.com/app/1078920/Main_Assembly/)
+- [*Algodoo*](https://www.algodoo.com/)
 
 ### Daily, generated, and community-authored puzzles
 
@@ -1247,41 +1247,41 @@ Games are grouped by subgenre and design lineage. Hybrid games may appear in mor
 - [*Connections*](https://www.nytimes.com/games/connections)
 - [*Spelling Bee*](https://www.nytimes.com/puzzles/spelling-bee)
 - [New York Times Games](https://www.nytimes.com/crosswords)
-- *Knotwords*
-- *Good Sudoku*
+- [*Knotwords*](https://store.steampowered.com/app/1963900/Knotwords/)
+- [*Good Sudoku*](https://apps.apple.com/us/app/good-sudoku-by-zach-gage/id1489118195)
 - [*Puzzmo*](https://www.puzzmo.com/)
 - [*Cracking the Cryptic*](https://www.crackingthecryptic.com/)
 - [*Simon Tatham's Portable Puzzle Collection*](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/)
-- *Baba Is You*
-- *Portal 2*
-- *Escape Simulator*
-- *Mario Maker 2*
-- *Dreams*
-- *Levelhead*
-- *Contraption Maker*
-- *Poly Bridge 2*
-- *Opus Magnum*
+- [*Baba Is You*](https://store.steampowered.com/app/736260/Baba_Is_You/)
+- [*Portal 2*](https://store.steampowered.com/app/620/Portal_2/)
+- [*Escape Simulator*](https://store.steampowered.com/app/1435790/Escape_Simulator/)
+- [*Mario Maker 2*](https://en.wikipedia.org/wiki/Super_Mario_Maker_2)
+- [*Dreams*](https://en.wikipedia.org/wiki/Dreams_(video_game))
+- [*Levelhead*](https://store.steampowered.com/app/792710/Levelhead_Platformer_Maker/)
+- [*Contraption Maker*](https://store.steampowered.com/app/241240/Contraption_Maker/)
+- [*Poly Bridge 2*](https://store.steampowered.com/app/1062160/Poly_Bridge_2/)
+- [*Opus Magnum*](https://store.steampowered.com/app/558990/Opus_Magnum/)
 - [*PuzzleScript*](https://www.puzzlescript.net/)
-- *Hexcells Infinite*
-- *Globesweeper*
-- *Nonograms Katana*
-- *Sudoku variants*
-- *Minesweeper variants*
-- *Islands of Insight*
+- [*Hexcells Infinite*](https://store.steampowered.com/app/304410/Hexcells_Infinite/)
+- [*Globesweeper*](https://store.steampowered.com/app/982220/Globesweeper/)
+- [*Nonograms Katana*](https://apps.apple.com/us/app/nonograms-katana/id1037710023)
+- [*Sudoku variants*](https://en.wikipedia.org/wiki/Sudoku)
+- [*Minesweeper variants*](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
+- [*Islands of Insight*](https://store.steampowered.com/app/2071500/Islands_of_Insight/)
 
 ### Hybrid and cross-category games
 
 These games combine mechanics from multiple puzzle subgenres:
 
-- *Outer Wilds*
-- *TUNIC*
-- *Lorelei and the Laser Eyes*
-- *COCOON*
-- *The Case of the Golden Idol*
-- *Inscryption*
-- *Baba Is You*
-- *Return of the Obra Dinn*
-- *Animal Well*
-- *Void Stranger*
+- [*Outer Wilds*](https://store.steampowered.com/app/753640/Outer_Wilds/)
+- [*TUNIC*](https://store.steampowered.com/app/553420/TUNIC/)
+- [*Lorelei and the Laser Eyes*](https://store.steampowered.com/app/2008920/Lorelei_and_the_Laser_Eyes/)
+- [*COCOON*](https://store.steampowered.com/app/1497440/COCOON/)
+- [*The Case of the Golden Idol*](https://store.steampowered.com/app/1677770/The_Case_of_the_Golden_Idol/)
+- [*Inscryption*](https://store.steampowered.com/app/1092790/Inscryption/)
+- [*Baba Is You*](https://store.steampowered.com/app/736260/Baba_Is_You/)
+- [*Return of the Obra Dinn*](https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/)
+- [*Animal Well*](https://store.steampowered.com/app/813230/ANIMAL_WELL/)
+- [*Void Stranger*](https://store.steampowered.com/app/2121980/Void_Stranger/)
 
 ---
