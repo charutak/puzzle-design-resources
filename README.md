@@ -36,29 +36,29 @@ Resources are grouped by subject.
 | Resource | Format | Subject |
 |---|---|---|
 | [MDA: A Formal Approach to Game Design and Game Research](https://users.cs.northwestern.edu/~hunicke/MDA.pdf) | Paper | Mechanics, dynamics, and aesthetics. |
-| [Formal Abstract Design Tools](https://www.designersnotebook.com/Books/FADT_Online.pdf) | Paper | Intention, perceivable consequence, and narrative. |
-| [I Have No Words & I Must Design](https://www.costik.com/nowords2002.pdf) | Essay | Decisions, goals, opposition, and endogenous meaning. |
-| [Puzzle Design and the Cerebral Cortex](https://www.gamedeveloper.com/design/puzzle-design-and-the-cerebral-cortex) | Article | Inference, mental models, and puzzle solving. |
+| [Formal Abstract Design Tools](https://www.gamedeveloper.com/design/formal-abstract-design-tools) | Paper | Intention, perceivable consequence, and narrative. |
+| [I Have No Words & I Must Design](https://doi.org/10.26503/dl.v2002i1.29) | Essay | Decisions, goals, opposition, and endogenous meaning. |
+| [Designing Video Game Puzzles](https://www.gamedeveloper.com/design/designing-video-game-puzzles) | Article | Inference, mental models, and puzzle solving. |
 | [What Makes a Good Puzzle?](https://www.youtube.com/watch?v=zsjC6fa_YBg) | Video | Assumptions, deduction, and revelation. |
 | [*Rules of Play*](https://mitpress.mit.edu/9780262240451/rules-of-play/) | Book | Rules, systems, play, and culture. |
 | [*Characteristics of Games*](https://mitpress.mit.edu/9780262017138/characteristics-of-games/) | Book | Comparative terminology for games. |
 | [*A Theory of Fun for Game Design*](https://www.theoryoffun.com/) | Book | Pattern recognition and learning. |
 | [*The Art of Failure*](https://mitpress.mit.edu/9780262529952/the-art-of-failure/) | Book | Failure and player motivation. |
 | [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) | Book | Forms of uncertainty in games. |
-| [*Game Feel*](https://www.game-feel.com/) | Book | Input, response, simulation, and audiovisual feedback. |
+| [*Game Feel*](https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) | Book | Input, response, simulation, and audiovisual feedback. |
 
 ### Puzzle construction and level design
 
 | Resource | Format | Subject |
 |---|---|---|
-| [The Witness puzzle design process](http://the-witness.net/news/2016/02/puzzle-design-process/) | Article | Illustrated examples of puzzle construction and iteration. |
+| [The Witness puzzle design process](https://www.gamedeveloper.com/design/indiecade-inside-jonathan-blow-s-puzzle-design-process) | Article | Illustrated examples of puzzle construction and iteration. |
 | [The Witness development blog](http://the-witness.net/news/) | Blog | Design, art, technology, and production notes. |
 | [Draknek & Friends](https://www.draknek.org/) | Studio archive | Puzzle games, design writing, and development material. |
-| [*Puzzlecraft*](https://lonesharkgames.com/puzzles/) | Book | Puzzle construction, editing, and presentation. |
+| [*Puzzlecraft*](https://lonesharkgames.com/puzzlecraft-how-to-make-every-kind-of-puzzle/) | Book | Puzzle construction, editing, and presentation. |
 | [The Level Design Book](https://book.leveldesignbook.com/) | Online book | Level-design concepts and production workflows. |
 | [PuzzleScript gallery](https://www.puzzlescript.net/Gallery/) | Game/source archive | Small grid-based games with inspectable source. |
 | [Thinky Games](https://thinkygames.com/) | Publication | Puzzle-game news, reviews, interviews, and releases. |
-| [Puzzlon](https://www.puzzlon.com/) | Publication | Puzzle-design articles and developer interviews. |
+| [Puzzlon](https://adventuron.io/puzzlon) | Tool | Puzzle-dependency charts and design documentation. |
 | [Cerebral Puzzle Showcase](https://www.cerebralpuzzleshowcase.com/) | Festival | Puzzle-game catalog and showcase. |
 | [Confounding Calendar](https://confoundingcalendar.itch.io/) | Anthology | Annual collection of short experimental puzzle games. |
 
@@ -100,9 +100,9 @@ Resources are grouped by subject.
 
 | Resource | Format | Subject |
 |---|---|---|
-| [How I Got My Mom to Play Through Plants vs. Zombies](https://www.gamedeveloper.com/design/how-i-got-my-mom-to-play-through-plants-vs-zombies) | Article | Tutorial usability observation. |
+| [How I Got My Mom to Play Through Plants vs. Zombies](https://www.gamedeveloper.com/design/video-how-i-got-my-mom-to-play-through-i-plants-vs-zombies-i-) | Article | Tutorial usability observation. |
 | [The Door Problem](https://lizengland.com/blog/2014/04/the-door-problem/) | Article | Cross-disciplinary implementation of game interactions. |
-| [*The Gamer's Brain*](https://celiahodent.com/the-gamers-brain/) | Book | Perception, attention, memory, learning, and UX. |
+| [*The Gamer's Brain*](https://thegamersbrain.com/) | Book | Perception, attention, memory, learning, and UX. |
 | [Cognitive Load Theory](https://doi.org/10.1207/s15516709cog1202_4) | Paper | Working memory and instructional design. |
 | [Information-gap theory of curiosity](https://doi.org/10.1037/0033-2909.116.1.75) | Paper | Curiosity and missing information. |
 | [Game Maker's Toolkit](https://www.youtube.com/@GMTK) | Video channel | Game and level-design case studies. |
@@ -117,7 +117,7 @@ Resources are grouped by subject.
 | [Interactive Fiction Technology Foundation](https://iftechfoundation.org/) | Organization | Interactive-fiction tools, archives, and preservation. |
 | [The IF Theory Reader](https://ifarchive.org/if-archive/books/IFTheoryBook.pdf) | Book | Interactive-fiction theory and criticism. |
 | [AdventureX](https://www.adventurexpo.org/) | Conference | Adventure-game talks and developer community. |
-| [Narrative Games Conference](https://narrativegamesconference.com/) | Conference | Interactive-narrative talks and community. |
+| [NarraScope](https://narrascope.org/) | Conference | Interactive-narrative talks and community. |
 | [ink](https://www.inklestudios.com/ink/) | Tool | Narrative scripting and engine integration. |
 | [Twine](https://twinery.org/) | Tool | Hypertext and branching narrative. |
 
@@ -141,8 +141,8 @@ Resources are grouped by subject.
 |---|---|
 | [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/) | Guidance grouped by implementation complexity. |
 | [Accessible Player Experiences](https://accessible.games/accessible-player-experiences/) | Accessible design patterns organized by player experience. |
-| [Gaming Accessibility Fundamentals](https://learn.microsoft.com/en-us/gaming/accessibility/gaming-accessibility-fundamentals/) | Microsoft accessibility learning materials. |
-| [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/) | Platform implementation and testing guidance. |
+| [Gaming Accessibility Fundamentals](https://learn.microsoft.com/en-us/training/paths/gaming-accessibility-fundamentals/) | Microsoft accessibility learning materials. |
+| [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) | Platform implementation and testing guidance. |
 | [PlayStation Accessibility](https://www.playstation.com/en-us/accessibility/) | Platform features and accessibility terminology. |
 | [Can I Play That?](https://caniplaythat.com/) | Accessibility reviews and reporting. |
 | [AbleGamers](https://ablegamers.org/) | Research, support, and accessible-design advocacy. |
@@ -157,7 +157,7 @@ Resources are grouped by subject.
 |---|---|
 | [How To Market A Game](https://howtomarketagame.com/) | Steam pages, positioning, festivals, and release data. |
 | [Steamworks documentation](https://partner.steamgames.com/doc/home) | Steam builds, store features, cloud saves, demos, and localization. |
-| [itch.io creator documentation](https://itch.io/docs/creators/) | Pages, pricing, analytics, jams, and distribution. |
+| [itch.io creator documentation](https://itch.io/docs/creators/getting-started) | Pages, pricing, analytics, jams, and distribution. |
 | [presskit()](https://dopresskit.com/) | Press-kit structure and generator. |
 | [Game Developer](https://www.gamedeveloper.com/) | Development articles and postmortems. |
 | [GDC Vault](https://www.gdcvault.com/) | Conference talk and slide archive. |
@@ -174,22 +174,22 @@ Resources are grouped by subject.
 #### Puzzle and game design
 
 - [*The Art of Game Design: A Book of Lenses*](https://schellgames.com/art-of-game-design/) — Jesse Schell; design lenses covering systems, players, teams, stories, and production.
-- [*Puzzlecraft*](https://lonesharkgames.com/puzzles/) — Mike Selinker and Thomas Snyder; construction principles and examples across puzzle traditions.
-- [*Challenges for Game Designers*](https://www.routledge.com/Challenges-for-Game-Designers/Brathwaite-Schreiber/p/book/9781542453318) — Brenda Romero and Ian Schreiber; hands-on exercises that do not depend on programming.
+- [*Puzzlecraft*](https://lonesharkgames.com/puzzlecraft-how-to-make-every-kind-of-puzzle/) — Mike Selinker and Thomas Snyder; construction principles and examples across puzzle traditions.
+- [*Challenges for Game Designers*](https://openlibrary.org/isbn/9781542453318) — Brenda Romero and Ian Schreiber; hands-on exercises that do not depend on programming.
 - [*Rules of Play*](https://mitpress.mit.edu/9780262240451/rules-of-play/) — Katie Salen Tekinbaş and Eric Zimmerman; systems, rules, culture, and meaningful play.
 - [*Characteristics of Games*](https://mitpress.mit.edu/9780262017138/characteristics-of-games/) — George Skaff Elias, Richard Garfield, and K. Robert Gutschera; analytical vocabulary for comparing games.
-- [*Game Mechanics: Advanced Game Design*](https://www.routledge.com/Game-Mechanics-Advanced-Game-Design/Adams-Dormans/p/book/9780321820273) — Ernest Adams and Joris Dormans; economies, feedback, emergence, and Machinations.
+- [*Game Mechanics: Advanced Game Design*](https://openlibrary.org/isbn/9780321820273) — Ernest Adams and Joris Dormans; economies, feedback, emergence, and Machinations.
 - [*Advanced Game Design: A Systems Approach*](https://www.oreilly.com/library/view/advanced-game-design/9780134667690/) — Michael Sellers; systems-thinking methods for game design.
 - [*Designing Games*](https://www.oreilly.com/library/view/designing-games/9781449337933/) — Tynan Sylvester; engineered player experience, decisions, and emotion.
 - [*A Game Design Vocabulary*](https://www.pearson.com/en-us/subject-catalog/p/game-design-vocabulary-a-exploring-the-foundational-principles-behind-good-game-design/P200000009850) — Anna Anthropy and Naomi Clark; games as expressive systems and grammar.
 - [*The Well-Played Game*](https://mitpress.mit.edu/9780262528123/the-well-played-game/) — Bernard De Koven; play communities, fairness, and the “play community.”
-- [*Game Feel*](https://www.game-feel.com/) — Steve Swink; real-time control and moment-to-moment response.
+- [*Game Feel*](https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) — Steve Swink; real-time control and moment-to-moment response.
 - [*Level Design: Concept, Theory, and Practice*](https://book.leveldesignbook.com/) — free, evolving reference on spatial design and production.
 
 #### Psychology, learning, and usability
 
 - [*The Design of Everyday Things*](https://mitpress.mit.edu/9780262525671/the-design-of-everyday-things/) — Don Norman; affordances, signifiers, feedback, and conceptual models.
-- [*The Gamer's Brain*](https://celiahodent.com/the-gamers-brain/) — Celia Hodent; perception, attention, memory, learning, and UX.
+- [*The Gamer's Brain*](https://thegamersbrain.com/) — Celia Hodent; perception, attention, memory, learning, and UX.
 - [*A Theory of Fun for Game Design*](https://www.theoryoffun.com/) — Raph Koster; fun as learning and pattern mastery.
 - [*Flow*](https://www.harpercollins.com/products/flow-mihaly-csikszentmihalyi) — Mihaly Csikszentmihalyi; challenge, skill, attention, and intrinsic experience.
 - [*Thinking, Fast and Slow*](https://us.macmillan.com/books/9780374533557/thinkingfastandslow/) — Daniel Kahneman; judgment, decision-making, and cognitive bias.
@@ -206,7 +206,7 @@ Resources are grouped by subject.
 
 ### Talks and video channels
 
-- [GDC](https://www.youtube.com/@Gdconf) — conference talks about game design and development.
+- [GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ) — conference talks about game design and development.
 - [Game Maker's Toolkit](https://www.youtube.com/@GMTK) — video essays on puzzle, level, systemic, and accessibility design.
 - [Designing for Disability](https://www.youtube.com/playlist?list=PLc38fcMFcV_vOiX4C8iM3TFB8w9hf9U1g) — GMTK's focused accessibility series.
 - [Noclip](https://www.youtube.com/@NoclipDocs) — documentaries about games and their development.
@@ -242,9 +242,9 @@ Resources are grouped by subject.
 - [Thinky Games](https://thinkygames.com/) — news, reviews, interviews, and discovery across the modern puzzle scene.
 - [Confounding Calendar](https://confoundingcalendar.itch.io/) — annual anthology of experimental puzzle games.
 - [Cerebral Puzzle Showcase](https://www.cerebralpuzzleshowcase.com/) — festival and discovery hub for puzzle games.
-- [Puzzlon](https://www.puzzlon.com/) — developer interviews and puzzle-game design articles.
+- [Puzzlon](https://adventuron.io/puzzlon) — browser-based tool for mapping puzzle dependencies.
 - [PuzzleScript gallery](https://www.puzzlescript.net/Gallery/) — hundreds of small rule systems to play and inspect.
-- [Thinky Puzzle Games Steam curator](https://store.steampowered.com/curator/39745250-Thinky-Games/) — a browsable catalog with short classifications.
+- [Thinky Puzzle Games Steam curator](https://store.steampowered.com/curator/44830649-Thinky-Games/) — a browsable catalog with short classifications.
 
 #### General design and production
 
@@ -266,14 +266,14 @@ Resources are grouped by subject.
 
 ### Podcasts and interviews
 
-- [Designer Notes](https://www.idlethumbs.net/designernotes) — long interviews focused on how designers think and work.
+- [Designer Notes](https://podcasts.apple.com/us/podcast/designer-notes/id935345158) — long interviews focused on how designers think and work.
 - [The AIAS Game Maker's Notebook](https://www.interactive.org/Interviews/the_game_makers_notebook.asp) — interviews with senior developers across disciplines.
 - [Eggplant: The Secret Lives of Games](https://eggplant.show/) — interviews with independent creators, including puzzle designers.
 - [Game Design Round Table](https://thegamedesignroundtable.com/) — digital and tabletop design discussions.
 - [The Spelunky Showlike](https://thespelunkyshowlike.libsyn.com/) — systems, procedural design, and close readings of individual games.
 - [Coffee with Butterscotch](https://www.bscotch.net/podcast) — independent production and studio operations.
-- [Script Lock](https://www.scriptlockpodcast.com/) — interviews about writing and narrative design for games.
-- [Humans Who Make Games](https://www.patreon.com/HumansWhoMakeGames) — Adam Conover's long-form creator interviews.
+- [Script Lock](https://podcasts.apple.com/us/podcast/script-lock/id1046162544) — interviews about writing and narrative design for games.
+- [Humans Who Make Games](https://podcasts.apple.com/us/podcast/humans-who-make-games-with-adam-conover/id1432764935) — Adam Conover's long-form creator interviews.
 
 ### Academic and research gateways
 
@@ -288,17 +288,17 @@ Resources are grouped by subject.
 
 ### Communities, events, and jams
 
-- [Thinky Games Discord](https://thinkygames.com/) — follow the community link on the site for puzzle players and developers.
+- [Thinky Games Discord](https://discord.com/invite/zbtryBr8dR) — community for puzzle players and developers.
 - [PuzzleScript community](https://www.puzzlescript.net/Documentation/) — documentation links to the current forum/community spaces.
 - [r/puzzlevideogames](https://www.reddit.com/r/puzzlevideogames/) — releases, requests, and discussion.
 - [r/gamedesign](https://www.reddit.com/r/gamedesign/) — broad game-design discussion.
 - [Interactive Fiction Community Forum](https://intfiction.org/) — active craft, tooling, testing, and competition community.
 - [Global Game Jam](https://globalgamejam.org/) — rapid collaboration and theme-driven constraint.
-- [Ludum Dare](https://ldjam.com/) — long-running solo/team game jam with public process and feedback.
-- [GMTK Game Jam](https://itch.io/jams) — current and archived game jams.
-- [A Game By Its Cover](https://itch.io/jam/a-game-by-its-cover) — game jam based on fictional cartridge art.
+- [Ludum Dare](https://ludumdare.com/) — long-running solo/team game jam with public process and feedback.
+- [GMTK Game Jam](https://gamemakerstoolkit.com/jam/) — current and archived game jams.
+- [A Game By Its Cover](https://itch.io/jam/a-game-by-its-cover-2024) — game jam based on fictional cartridge art.
 - [AdventureX](https://www.adventurexpo.org/) — adventure-game conference and talk archive.
-- [Narrative Games Conference](https://narrativegamesconference.com/) — talks and community for interactive narrative craft.
+- [NarraScope](https://narrascope.org/) — talks and community for interactive narrative craft.
 - [IndieCade](https://www.indiecade.com/) — independent and experimental game festival.
 
 ### Creation, analysis, and production tools
@@ -340,7 +340,7 @@ Resources are grouped by subject.
 ### Tabletop and physical puzzle traditions
 
 - [MIT Mystery Hunt](https://puzzles.mit.edu/) — archive links and contemporary examples of team-based puzzle hunts.
-- [Puzzled Pint](https://puzzledpint.com/puzzles/) — monthly puzzle sets with solutions.
+- [Puzzled Pint](https://puzzledpint.org/puzzle-archive/) — monthly puzzle sets with solutions.
 - [Puzzle Baron](https://www.puzzlebaron.com/) — classic logic-grid and paper puzzle forms.
 - [Nikoli](https://www.nikoli.co.jp/en/) — publisher behind influential pencil-puzzle forms including Sudoku and Slitherlink.
 - [Grandmaster Puzzles](https://www.gmpuzzles.com/) — logic puzzles and an archive of prior puzzles.
@@ -866,7 +866,7 @@ Games are grouped by subgenre and design lineage. Hybrid games may appear in mor
 - *Environmental Station Alpha*
 - *Noita*
 - *Blue Prince*
-- [*Frog Fractions*](https://twinbeard.com/frog-fractions/)
+- [*Frog Fractions*](http://twinbeard.com/frog-fractions/)
 - *The Black Watchmen*
 - *Pony Island*
 - *Inscryption*
