@@ -1,8 +1,15 @@
 # Puzzle Design Resources
 
-> A directory of books, articles, talks, tools, communities, research, and games related to puzzle design.
+> A collection of resources for the study and practice of puzzle design: theory, construction, tools, playtesting, accessibility, and the games themselves. Intended for designers working in puzzle games.
 
-This directory is divided into [Resources](#resources) and a [List of games](#list-of-games).
+Compiled by Charu Tak, with assistance from AI. Some links may become outdated over time; please open an issue to report any that no longer work.
+
+This directory is divided into [Resources](#resources) for puzzle games and a [List of puzzle games](#list-of-games) organised by genre.
+
+## Contents
+
+- [Resources](#resources)
+- [List of games](#list-of-games)
 
 ## Resources
 
@@ -27,11 +34,12 @@ Resources are grouped by subject.
 - [Communities, events, and jams](#communities-events-and-jams)
 - [Creation, analysis, and production tools](#creation-analysis-and-production-tools)
 - [Tabletop and physical puzzle traditions](#tabletop-and-physical-puzzle-traditions)
-- [List of games](#list-of-games)
 
 ---
 
 ### Foundations and theory
+
+_The core concepts and vocabulary underpinning puzzle and game design._
 
 | Resource                                                                                                                  | Format  | Subject                                                |
 | ------------------------------------------------------------------------------------------------------------------------- | ------- | ------------------------------------------------------ |
@@ -49,6 +57,8 @@ Resources are grouped by subject.
 
 ### Puzzle construction and level design
 
+_Techniques for building individual puzzles and sequencing them into levels._
+
 | Resource                                                                                                                         | Format              | Subject                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------- | ------------------- | ---------------------------------------------------------- |
 | [The Witness puzzle design process](https://www.gamedeveloper.com/design/indiecade-inside-jonathan-blow-s-puzzle-design-process) | Article             | Illustrated examples of puzzle construction and iteration. |
@@ -64,6 +74,8 @@ Resources are grouped by subject.
 
 ### Systems, logic, and procedural generation
 
+_Designing rule systems and generating puzzle content algorithmically._
+
 | Resource                                                                                           | Format                | Subject                                               |
 | -------------------------------------------------------------------------------------------------- | --------------------- | ----------------------------------------------------- |
 | [Stanford Encyclopedia: Logic and Games](https://plato.stanford.edu/entries/logic-games/)          | Reference             | Formal logic and games.                               |
@@ -78,6 +90,8 @@ Resources are grouped by subject.
 | [Simon Tatham's Portable Puzzle Collection](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/) | Software/source       | Generated implementations of many logic-puzzle forms. |
 
 ### Prototyping tools and engines
+
+_Engines and frameworks for quickly building and testing puzzle prototypes._
 
 | Resource                                                 | Focus                                       |
 | -------------------------------------------------------- | ------------------------------------------- |
@@ -98,6 +112,8 @@ Resources are grouped by subject.
 
 ### Tutorials, difficulty, and hints
 
+_Teaching mechanics, tuning difficulty, and guiding stuck players._
+
 | Resource                                                                                                                                                  | Format        | Subject                                                 |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- | ------------------------------------------------------- |
 | [How I Got My Mom to Play Through Plants vs. Zombies](https://www.gamedeveloper.com/design/video-how-i-got-my-mom-to-play-through-i-plants-vs-zombies-i-) | Article       | Tutorial usability observation.                         |
@@ -109,6 +125,8 @@ Resources are grouped by subject.
 | [Cracking the Cryptic](https://www.youtube.com/@CrackingTheCryptic)                                                                                       | Video channel | Expert solving of sudoku and logic variants.            |
 
 ### Narrative and adventure design
+
+_Weaving story and world into puzzles and adventure games._
 
 | Resource                                                                        | Format       | Subject                                                  |
 | ------------------------------------------------------------------------------- | ------------ | -------------------------------------------------------- |
@@ -123,6 +141,8 @@ Resources are grouped by subject.
 
 ### Playtesting, UX, and analytics
 
+_Observing players, refining usability, and measuring how puzzles perform._
+
 | Resource                                                                         | Format      | Subject                                  |
 | -------------------------------------------------------------------------------- | ----------- | ---------------------------------------- |
 | [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/) | Article     | Usability-test planning and observation. |
@@ -136,6 +156,8 @@ Resources are grouped by subject.
 | [Backtrace](https://backtrace.io/)                                               | Service     | Game crash diagnostics.                  |
 
 ### Accessibility
+
+_Making puzzles playable for the widest possible range of players._
 
 | Resource                                                                                                                 | Focus                                                      |
 | ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------- |
@@ -152,6 +174,8 @@ Resources are grouped by subject.
 | [Color Oracle](https://colororacle.org/)                                                                                 | Color-vision-deficiency simulation.                        |
 
 ### Production, release, and preservation
+
+_Shipping, maintaining, and preserving finished games._
 
 | Resource                                                                       | Focus                                                               |
 | ------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
@@ -170,6 +194,8 @@ Resources are grouped by subject.
 ---
 
 ### Books and long-form references
+
+_In-depth books on design, psychology, and narrative._
 
 #### Puzzle and game design
 
@@ -206,6 +232,8 @@ Resources are grouped by subject.
 
 ### Talks and video channels
 
+_Conference talks and video series on puzzle and game design._
+
 - [GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ) — conference talks about game design and development.
 - [Game Maker's Toolkit](https://www.youtube.com/@GMTK) — video essays on puzzle, level, systemic, and accessibility design.
 - [Designing for Disability](https://www.youtube.com/playlist?list=PLc38fcMFcV_vOiX4C8iM3TFB8w9hf9U1g) — GMTK's focused accessibility series.
@@ -234,6 +262,8 @@ Resources are grouped by subject.
 - Zach Barth, **Zachtronics design and postmortem talks** — open-ended problems, scoring histograms, and production.
 
 ### Essays, blogs, and criticism
+
+_Written analysis and criticism from designers and critics._
 
 #### Puzzle-focused
 
@@ -266,6 +296,8 @@ Resources are grouped by subject.
 
 ### Podcasts and interviews
 
+_Conversations with designers about their craft and process._
+
 - [Designer Notes](https://podcasts.apple.com/us/podcast/designer-notes/id935345158) — long interviews focused on how designers think and work.
 - [The AIAS Game Maker's Notebook](https://www.interactive.org/Interviews/the_game_makers_notebook.asp) — interviews with senior developers across disciplines.
 - [Eggplant: The Secret Lives of Games](https://eggplant.show/) — interviews with independent creators, including puzzle designers.
@@ -277,6 +309,8 @@ Resources are grouped by subject.
 
 ### Academic and research gateways
 
+_Scholarly work and research databases on games and puzzles._
+
 - [DiGRA Digital Library](https://dl.digra.org/) — open proceedings from games-research conferences.
 - [Game Studies](https://gamestudies.org/) — peer-reviewed open-access journal founded in 2001.
 - [FDG proceedings](https://dl.acm.org/conference/fdg) — Foundations of Digital Games research.
@@ -287,6 +321,8 @@ Resources are grouped by subject.
 - [The Online Encyclopedia of Integer Sequences](https://oeis.org/) — searchable mathematical patterns and references.
 
 ### Communities, events, and jams
+
+_Places to share work, find peers, and join design events._
 
 - [Thinky Games Discord](https://discord.com/invite/zbtryBr8dR) — community for puzzle players and developers.
 - [PuzzleScript community](https://www.puzzlescript.net/Documentation/) — documentation links to the current forum/community spaces.
@@ -302,6 +338,8 @@ Resources are grouped by subject.
 - [IndieCade](https://www.indiecade.com/) — independent and experimental game festival.
 
 ### Creation, analysis, and production tools
+
+_Software for building, analysing, and polishing puzzle games._
 
 #### Level and content editing
 
@@ -339,6 +377,8 @@ Resources are grouped by subject.
 
 ### Tabletop and physical puzzle traditions
 
+_Board games, physical puzzles, and their design heritage._
+
 - [MIT Mystery Hunt](https://puzzles.mit.edu/) — archive links and contemporary examples of team-based puzzle hunts.
 - [Puzzled Pint](https://puzzledpint.org/puzzle-archive/) — monthly puzzle sets with solutions.
 - [Puzzle Baron](https://www.puzzlebaron.com/) — classic logic-grid and paper puzzle forms.
@@ -354,28 +394,48 @@ Games are grouped by subgenre and design lineage. Hybrid games may appear in mor
 
 ### Subgenre index
 
-| Subgenres                                                                                           | Subgenres                                                                                                       |
-| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [Foundational abstract and paper puzzles](#foundational-abstract-and-paper-puzzles)                 | [Pure deduction and logic grids](#pure-deduction-and-logic-grids)                                               |
-| [Sokoban and block pushing](#sokoban-and-block-pushing)                                             | [Body geometry and constrained movement](#body-geometry-and-constrained-movement)                               |
-| [Visual rule induction and pattern discovery](#visual-rule-induction-and-pattern-discovery)         | [Character routing and indirect control](#character-routing-and-indirect-control)                               |
-| [Rule manipulation and semantic puzzles](#rule-manipulation-and-semantic-puzzles)                   | [Recursion, scale, dimensions, and impossible space](#recursion-scale-dimensions-and-impossible-space)          |
-| [Paths, networks, routing, and line drawing](#paths-networks-routing-and-line-drawing)              | [Spatial packing, assembly, and object arrangement](#spatial-packing-assembly-and-object-arrangement)           |
-| [Observation, sorting, and cataloguing](#observation-sorting-and-cataloguing)                       | [Mechanical contraptions and puzzle boxes](#mechanical-contraptions-and-puzzle-boxes)                           |
-| [Environmental first-person puzzle worlds](#environmental-first-person-puzzle-worlds)               | [Portal, energy, and test-chamber puzzlers](#portal-energy-and-test-chamber-puzzlers)                           |
-| [Physics, construction, and engineering](#physics-construction-and-engineering)                     | [Time manipulation, prediction, and loops](#time-manipulation-prediction-and-loops)                             |
-| [Programming, instruction, and automation](#programming-instruction-and-automation)                 | [Factory, logistics, and optimization sandboxes](#factory-logistics-and-optimization-sandboxes)                 |
-| [Turn-based spatial tactics as puzzles](#turn-based-spatial-tactics-as-puzzles)                     | [Stealth and route-planning puzzles](#stealth-and-route-planning-puzzles)                                       |
-| [Puzzle-platformers and ability gating](#puzzle-platformers-and-ability-gating)                     | [Hidden knowledge, metapuzzles, and secret worlds](#hidden-knowledge-metapuzzles-and-secret-worlds)             |
-| [Detective, evidence, and reconstruction](#detective-evidence-and-reconstruction)                   | [Language, translation, codes, and cryptography](#language-translation-codes-and-cryptography)                  |
-| [Word puzzles](#word-puzzles)                                                                       | [Number, nonogram, and pencil-puzzle videogames](#number-nonogram-and-pencil-puzzle-videogames)                 |
-| [Compact number and gesture systems](#compact-number-and-gesture-systems)                           | [Tile matching, match-three, and chain reactions](#tile-matching-match-three-and-chain-reactions)               |
-| [Falling-block and real-time action puzzles](#falling-block-and-real-time-action-puzzles)           | [Point-and-click and inventory adventures](#point-and-click-and-inventory-adventures)                           |
-| [Escape rooms and linked puzzle adventures](#escape-rooms-and-linked-puzzle-adventures)             | [Cooperative and asymmetric communication](#cooperative-and-asymmetric-communication)                           |
-| [Audio and rhythm puzzles](#audio-and-rhythm-puzzles)                                               | [Narrative-form and interface puzzles](#narrative-form-and-interface-puzzles)                                   |
-| [Horror puzzles](#horror-puzzles)                                                                   | [Card, deck, and dice puzzles](#card-deck-and-dice-puzzles)                                                     |
-| [VR and embodied spatial puzzles](#vr-and-embodied-spatial-puzzles)                                 | [Open-ended construction and multiple-solution puzzles](#open-ended-construction-and-multiple-solution-puzzles) |
-| [Daily, generated, and community-authored puzzles](#daily-generated-and-community-authored-puzzles) | [Hybrid and cross-category games](#hybrid-and-cross-category-games)                                             |
+- [Foundational abstract and paper puzzles](#foundational-abstract-and-paper-puzzles)
+- [Pure deduction and logic grids](#pure-deduction-and-logic-grids)
+- [Sokoban and block pushing](#sokoban-and-block-pushing)
+- [Body geometry and constrained movement](#body-geometry-and-constrained-movement)
+- [Visual rule induction and pattern discovery](#visual-rule-induction-and-pattern-discovery)
+- [Character routing and indirect control](#character-routing-and-indirect-control)
+- [Rule manipulation and semantic puzzles](#rule-manipulation-and-semantic-puzzles)
+- [Recursion, scale, dimensions, and impossible space](#recursion-scale-dimensions-and-impossible-space)
+- [Paths, networks, routing, and line drawing](#paths-networks-routing-and-line-drawing)
+- [Spatial packing, assembly, and object arrangement](#spatial-packing-assembly-and-object-arrangement)
+- [Observation, sorting, and cataloguing](#observation-sorting-and-cataloguing)
+- [Mechanical contraptions and puzzle boxes](#mechanical-contraptions-and-puzzle-boxes)
+- [Environmental first-person puzzle worlds](#environmental-first-person-puzzle-worlds)
+- [Portal, energy, and test-chamber puzzlers](#portal-energy-and-test-chamber-puzzlers)
+- [Physics, construction, and engineering](#physics-construction-and-engineering)
+- [Time manipulation, prediction, and loops](#time-manipulation-prediction-and-loops)
+- [Programming, instruction, and automation](#programming-instruction-and-automation)
+- [Factory, logistics, and optimization sandboxes](#factory-logistics-and-optimization-sandboxes)
+- [Turn-based spatial tactics as puzzles](#turn-based-spatial-tactics-as-puzzles)
+- [Stealth and route-planning puzzles](#stealth-and-route-planning-puzzles)
+- [Puzzle-platformers and ability gating](#puzzle-platformers-and-ability-gating)
+- [Hidden knowledge, metapuzzles, and secret worlds](#hidden-knowledge-metapuzzles-and-secret-worlds)
+- [Detective, evidence, and reconstruction](#detective-evidence-and-reconstruction)
+- [Language, translation, codes, and cryptography](#language-translation-codes-and-cryptography)
+- [Word puzzles](#word-puzzles)
+- [Number, nonogram, and pencil-puzzle videogames](#number-nonogram-and-pencil-puzzle-videogames)
+- [Compact number and gesture systems](#compact-number-and-gesture-systems)
+- [Tile matching, match-three, and chain reactions](#tile-matching-match-three-and-chain-reactions)
+- [Falling-block and real-time action puzzles](#falling-block-and-real-time-action-puzzles)
+- [Point-and-click and inventory adventures](#point-and-click-and-inventory-adventures)
+- [Escape rooms and linked puzzle adventures](#escape-rooms-and-linked-puzzle-adventures)
+- [Cooperative and asymmetric communication](#cooperative-and-asymmetric-communication)
+- [Audio and rhythm puzzles](#audio-and-rhythm-puzzles)
+- [Narrative-form and interface puzzles](#narrative-form-and-interface-puzzles)
+- [Horror puzzles](#horror-puzzles)
+- [Card, deck, and dice puzzles](#card-deck-and-dice-puzzles)
+- [VR and embodied spatial puzzles](#vr-and-embodied-spatial-puzzles)
+- [Open-ended construction and multiple-solution puzzles](#open-ended-construction-and-multiple-solution-puzzles)
+- [Daily, generated, and community-authored puzzles](#daily-generated-and-community-authored-puzzles)
+- [Hybrid and cross-category games](#hybrid-and-cross-category-games)
+
+---
 
 ### Foundational abstract and paper puzzles
 
