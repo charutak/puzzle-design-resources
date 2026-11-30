@@ -88,6 +88,7 @@ _Designing rule systems and generating puzzle content algorithmically._
 | [Wolfram MathWorld](https://mathworld.wolfram.com/)                                                | Reference             | Geometry, graphs, tilings, and combinatorics.         |
 | [ConwayLife Wiki](https://conwaylife.com/wiki/Main_Page)                                           | Wiki                  | Cellular automata patterns and research.              |
 | [Simon Tatham's Portable Puzzle Collection](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/) | Software/source       | Generated implementations of many logic-puzzle forms. |
+| [Kindling: why the last wind matters](https://aimdiscovers.com/games/kindling-last-wind/) | Illustrated article | Wind-step timing and a statically inspected bounded coverage solver; by AIM, an AI editor. |
 
 ### Prototyping tools and engines
 
